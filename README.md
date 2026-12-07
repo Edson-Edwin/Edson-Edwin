@@ -1,5 +1,3 @@
-# Edson Edwin Ninan
-
 I like building scalable backends and figuring out what happens to an API as traffic grows. Cloud infrastructure and DevOps are the parts I keep coming back to. On RiderSync, that means making a group of services easy for someone else to host. On Compass, it meant rethinking how we fetch Wikipedia data and testing the article service under load.
 
 [Portfolio](https://www.edsonedwinninan.online) · [LinkedIn](https://linkedin.com/in/edson-edwin-ninan) · [Email](mailto:edsonedwin01@gmail.com) · [LeetCode](https://leetcode.com/u/Edson-Edwin/)
@@ -28,13 +26,19 @@ I also built **[LuxeStay](https://github.com/Edson-Edwin/Luxestay)**, a hotel ma
 
 ## GitHub activity
 
-![Daily contribution heatmap with active days, current streak, and longest streak](./contrib-heatmap.svg)
+<picture>
+  <source media="(max-width: 640px)" srcset="./contrib-heatmap-mobile.svg">
+  <img src="./contrib-heatmap.svg" width="800" alt="Daily contribution heatmap with active days, current streak, and longest streak">
+</picture>
 
-![Contributions by week and by day of the week over the displayed calendar](./activity-trends.svg)
+<picture>
+  <source media="(max-width: 640px)" srcset="./activity-trends-mobile.svg">
+  <img src="./activity-trends.svg" width="800" alt="Contributions by week and by day of the week over the displayed calendar">
+</picture>
 
-### Trophy cabinet
+### GitHub trophies
 
-[![Edson's GitHub Profile Trophies across all available categories and ranks](https://trophy.ryglcloud.net/?username=Edson-Edwin&theme=onedark&row=4&column=4&margin-w=8&margin-h=8)](https://github.com/ryo-ma/github-profile-trophy)
+[![Edson's GitHub Profile Trophies across all available categories and ranks](https://trophy.ryglcloud.net/?username=Edson-Edwin&theme=darkhub&row=6&column=5&margin-w=6&margin-h=6)](https://github.com/ryo-ma/github-profile-trophy)
 
 [View my GitHub achievements](https://github.com/Edson-Edwin?tab=achievements) · [How the activity charts are generated](./scripts/README.md)
 

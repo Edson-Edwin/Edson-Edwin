@@ -1,6 +1,6 @@
 # Profile artwork
 
-The README embeds four local SVGs and a live GitHub Profile Trophy card.
+The README embeds local SVGs for the portrait, bio, and two activity charts and a live GitHub Profile Trophy card.
 The trophy card uses a mirror listed by the project and includes all ranks and categories.
 The original photo remains at
 `profile-photo.jpg`; only the derived ASCII portrait appears on the profile.
@@ -22,7 +22,7 @@ different photo, update its outline, foreground seeds, and crop coordinates.
 The prepared grayscale image is saved to `data/source-prepped.png`.
 
 Edit `make_info_card.py` to change the bio. Keep the text in the README in sync.
-The portrait prints once, row by row; the other cards fade in once. Reduced-motion
+The portrait prints once, row by row, and the bio fades in. The activity charts are static. Reduced-motion
 preferences disable these effects. Set `STATIC=1` when running a renderer to
 emit a still SVG for previews, then regenerate without it before committing.
 
@@ -43,7 +43,7 @@ If fetching or parsing fails, the workflow stops and retains the last committed
 graph. Dates follow UTC. Streaks are calculated within the displayed calendar;
 an unfinished zero-contribution day does not break yesterday's current streak.
 The activity chart groups the same daily counts into Monday-starting weeks and
-weekday totals. The first and last weeks cover only dates in the calendar.
+weekday totals. Each renderer also writes a narrow layout for the README’s mobile view. The first and last weeks cover only dates in the calendar.
 
 `.github/workflows/update-profile-art.yml` refreshes the calendar daily at
 06:17 UTC (11:47 IST), on relevant changes pushed to `main`, or when manually run

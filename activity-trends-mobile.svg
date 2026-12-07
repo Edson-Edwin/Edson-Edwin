@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="355" viewBox="0 0 380 355" role="img" aria-labelledby="title desc">
+<title id="title">Contribution trends</title><desc id="desc">Weekly totals and totals by weekday over the calendar above.</desc>
+<style>text{font-family:Inter,"DejaVu Sans",sans-serif;fill:#e6edf3}.muted{fill:#a1aeb9}.accent{fill:#7ee787}.number{font-weight:bold;font-variant-numeric:tabular-nums}</style>
+<rect x=".5" y=".5" width="379" height="354" rx="12" fill="#0d1117" stroke="#303a45"/>
+<text x="22" y="32" class="number" font-size="18" xml:space="preserve" >Weekly contributions</text>
+<text x="44" y="70" class="muted" font-size="11" xml:space="preserve" text-anchor="end">248</text>
+<path d="M52 66H356" stroke="#303a45"/>
+<text x="44" y="147" class="muted" font-size="11" xml:space="preserve" text-anchor="end">0</text>
+<path d="M52 143H356" stroke="#303a45"/>
+<polygon points="52,143 52.00,143.00 57.74,142.38 63.47,141.14 69.21,143.00 74.94,143.00 80.68,143.00 86.42,142.38 92.15,140.83 97.89,142.69 103.62,132.75 109.36,139.27 115.09,140.83 120.83,140.21 126.57,141.45 132.30,140.21 138.04,139.27 143.77,143.00 149.51,143.00 155.25,141.76 160.98,143.00 166.72,142.69 172.45,143.00 178.19,135.86 183.92,143.00 189.66,143.00 195.40,135.86 201.13,143.00 206.87,143.00 212.60,143.00 218.34,136.17 224.08,139.27 229.81,141.14 235.55,140.21 241.28,141.14 247.02,140.52 252.75,140.52 258.49,125.30 264.23,139.90 269.96,140.83 275.70,141.14 281.43,137.10 287.17,133.06 292.91,127.17 298.64,135.24 304.38,137.10 310.11,128.10 315.85,66.00 321.58,129.34 327.32,138.65 333.06,97.67 338.79,127.79 344.53,115.37 350.26,137.41 356.00,142.69 356,143" fill="#19342c"/>
+<polyline points="52.00,143.00 57.74,142.38 63.47,141.14 69.21,143.00 74.94,143.00 80.68,143.00 86.42,142.38 92.15,140.83 97.89,142.69 103.62,132.75 109.36,139.27 115.09,140.83 120.83,140.21 126.57,141.45 132.30,140.21 138.04,139.27 143.77,143.00 149.51,143.00 155.25,141.76 160.98,143.00 166.72,142.69 172.45,143.00 178.19,135.86 183.92,143.00 189.66,143.00 195.40,135.86 201.13,143.00 206.87,143.00 212.60,143.00 218.34,136.17 224.08,139.27 229.81,141.14 235.55,140.21 241.28,141.14 247.02,140.52 252.75,140.52 258.49,125.30 264.23,139.90 269.96,140.83 275.70,141.14 281.43,137.10 287.17,133.06 292.91,127.17 298.64,135.24 304.38,137.10 310.11,128.10 315.85,66.00 321.58,129.34 327.32,138.65 333.06,97.67 338.79,127.79 344.53,115.37 350.26,137.41 356.00,142.69" fill="none" stroke="#7ee787" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="52.00" cy="143.00" r="3.5" fill="transparent"><title>Week of 2025-12-01: 0 contributions</title></circle>
+<circle cx="57.74" cy="142.38" r="3.5" fill="transparent"><title>Week of 2025-12-08: 2 contributions</title></circle>
+<circle cx="63.47" cy="141.14" r="3.5" fill="transparent"><title>Week of 2025-12-15: 6 contributions</title></circle>
+<circle cx="69.21" cy="143.00" r="3.5" fill="transparent"><title>Week of 2025-12-22: 0 contributions</title></circle>
+<circle cx="74.94" cy="143.00" r="3.5" fill="transparent"><title>Week of 2025-12-29: 0 contributions</title></circle>
+<circle cx="80.68" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-01-05: 0 contributions</title></circle>
+<circle cx="86.42" cy="142.38" r="3.5" fill="transparent"><title>Week of 2026-01-12: 2 contributions</title></circle>
+<circle cx="92.15" cy="140.83" r="3.5" fill="transparent"><title>Week of 2026-01-19: 7 contributions</title></circle>
+<circle cx="97.89" cy="142.69" r="3.5" fill="transparent"><title>Week of 2026-01-26: 1 contributions</title></circle>
+<circle cx="103.62" cy="132.75" r="3.5" fill="transparent"><title>Week of 2026-02-02: 33 contributions</title></circle>
+<circle cx="109.36" cy="139.27" r="3.5" fill="transparent"><title>Week of 2026-02-09: 12 contributions</title></circle>
+<circle cx="115.09" cy="140.83" r="3.5" fill="transparent"><title>Week of 2026-02-16: 7 contributions</title></circle>
+<circle cx="120.83" cy="140.21" r="3.5" fill="transparent"><title>Week of 2026-02-23: 9 contributions</title></circle>
+<circle cx="126.57" cy="141.45" r="3.5" fill="transparent"><title>Week of 2026-03-02: 5 contributions</title></circle>
+<circle cx="132.30" cy="140.21" r="3.5" fill="transparent"><title>Week of 2026-03-09: 9 contributions</title></circle>
+<circle cx="138.04" cy="139.27" r="3.5" fill="transparent"><title>Week of 2026-03-16: 12 contributions</title></circle>
+<circle cx="143.77" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-03-23: 0 contributions</title></circle>
+<circle cx="149.51" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-03-30: 0 contributions</title></circle>
+<circle cx="155.25" cy="141.76" r="3.5" fill="transparent"><title>Week of 2026-04-06: 4 contributions</title></circle>
+<circle cx="160.98" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-04-13: 0 contributions</title></circle>
+<circle cx="166.72" cy="142.69" r="3.5" fill="transparent"><title>Week of 2026-04-20: 1 contributions</title></circle>
+<circle cx="172.45" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-04-27: 0 contributions</title></circle>
+<circle cx="178.19" cy="135.86" r="3.5" fill="transparent"><title>Week of 2026-05-04: 23 contributions</title></circle>
+<circle cx="183.92" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-05-11: 0 contributions</title></circle>
+<circle cx="189.66" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-05-18: 0 contributions</title></circle>
+<circle cx="195.40" cy="135.86" r="3.5" fill="transparent"><title>Week of 2026-05-25: 23 contributions</title></circle>
+<circle cx="201.13" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-06-01: 0 contributions</title></circle>
+<circle cx="206.87" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-06-08: 0 contributions</title></circle>
+<circle cx="212.60" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-06-15: 0 contributions</title></circle>
+<circle cx="218.34" cy="136.17" r="3.5" fill="transparent"><title>Week of 2026-06-22: 22 contributions</title></circle>
+<circle cx="224.08" cy="139.27" r="3.5" fill="transparent"><title>Week of 2026-06-29: 12 contributions</title></circle>
+<circle cx="229.81" cy="141.14" r="3.5" fill="transparent"><title>Week of 2026-07-06: 6 contributions</title></circle>
+<circle cx="235.55" cy="140.21" r="3.5" fill="transparent"><title>Week of 2026-07-13: 9 contributions</title></circle>
+<circle cx="241.28" cy="141.14" r="3.5" fill="transparent"><title>Week of 2026-07-20: 6 contributions</title></circle>
+<circle cx="247.02" cy="140.52" r="3.5" fill="transparent"><title>Week of 2026-07-27: 8 contributions</title></circle>
+<circle cx="252.75" cy="140.52" r="3.5" fill="transparent"><title>Week of 2026-08-03: 8 contributions</title></circle>
+<circle cx="258.49" cy="125.30" r="3.5" fill="transparent"><title>Week of 2026-08-10: 57 contributions</title></circle>
+<circle cx="264.23" cy="139.90" r="3.5" fill="transparent"><title>Week of 2026-08-17: 10 contributions</title></circle>
+<circle cx="269.96" cy="140.83" r="3.5" fill="transparent"><title>Week of 2026-08-24: 7 contributions</title></circle>
+<circle cx="275.70" cy="141.14" r="3.5" fill="transparent"><title>Week of 2026-08-31: 6 contributions</title></circle>
+<circle cx="281.43" cy="137.10" r="3.5" fill="transparent"><title>Week of 2026-09-07: 19 contributions</title></circle>
+<circle cx="287.17" cy="133.06" r="3.5" fill="transparent"><title>Week of 2026-09-14: 32 contributions</title></circle>
+<circle cx="292.91" cy="127.17" r="3.5" fill="transparent"><title>Week of 2026-09-21: 51 contributions</title></circle>
+<circle cx="298.64" cy="135.24" r="3.5" fill="transparent"><title>Week of 2026-09-28: 25 contributions</title></circle>
+<circle cx="304.38" cy="137.10" r="3.5" fill="transparent"><title>Week of 2026-10-05: 19 contributions</title></circle>
+<circle cx="310.11" cy="128.10" r="3.5" fill="transparent"><title>Week of 2026-10-12: 48 contributions</title></circle>
+<circle cx="315.85" cy="66.00" r="3.5" fill="transparent"><title>Week of 2026-10-19: 248 contributions</title></circle>
+<circle cx="321.58" cy="129.34" r="3.5" fill="transparent"><title>Week of 2026-10-26: 44 contributions</title></circle>
+<circle cx="327.32" cy="138.65" r="3.5" fill="transparent"><title>Week of 2026-11-02: 14 contributions</title></circle>
+<circle cx="333.06" cy="97.67" r="3.5" fill="transparent"><title>Week of 2026-11-09: 146 contributions</title></circle>
+<circle cx="338.79" cy="127.79" r="3.5" fill="transparent"><title>Week of 2026-11-16: 49 contributions</title></circle>
+<circle cx="344.53" cy="115.37" r="3.5" fill="transparent"><title>Week of 2026-11-23: 89 contributions</title></circle>
+<circle cx="350.26" cy="137.41" r="3.5" fill="transparent"><title>Week of 2026-11-30: 18 contributions</title></circle>
+<circle cx="356.00" cy="142.69" r="3.5" fill="transparent"><title>Week of 2026-12-07: 1 contributions</title></circle>
+<text x="52" y="167" class="muted" font-size="11" xml:space="preserve" text-anchor="start">07 Dec 2025</text>
+<text x="356" y="167" class="muted" font-size="11" xml:space="preserve" text-anchor="end">07 Dec 2026</text>
+<path d="M22 189H358" stroke="#303a45"/>
+<text x="22" y="220" class="number" font-size="18" xml:space="preserve" >Totals by weekday</text>
+<rect x="38.00" y="312.58" width="16" height="18.42" rx="3" fill="#488c71"/>
+<text x="46.0" y="304.58" class="bright" font-size="12" xml:space="preserve" text-anchor="middle">85</text>
+<text x="46.0" y="347" class="muted" font-size="11" xml:space="preserve" text-anchor="middle">Mon</text>
+<rect x="86.00" y="297.19" width="16" height="33.81" rx="3" fill="#488c71"/>
+<text x="94.0" y="289.19" class="bright" font-size="12" xml:space="preserve" text-anchor="middle">156</text>
+<text x="94.0" y="347" class="muted" font-size="11" xml:space="preserve" text-anchor="middle">Tue</text>
+<rect x="134.00" y="261.00" width="16" height="70.00" rx="3" fill="#7ee787"/>
+<text x="142.0" y="253.0" class="bright" font-size="12" xml:space="preserve" text-anchor="middle">323</text>
+<text x="142.0" y="347" class="muted" font-size="11" xml:space="preserve" text-anchor="middle">Wed</text>
+<rect x="182.00" y="299.58" width="16" height="31.42" rx="3" fill="#488c71"/>
+<text x="190.0" y="291.58" class="bright" font-size="12" xml:space="preserve" text-anchor="middle">145</text>
+<text x="190.0" y="347" class="muted" font-size="11" xml:space="preserve" text-anchor="middle">Thu</text>
+<rect x="230.00" y="306.08" width="16" height="24.92" rx="3" fill="#488c71"/>
+<text x="238.0" y="298.08" class="bright" font-size="12" xml:space="preserve" text-anchor="middle">115</text>
+<text x="238.0" y="347" class="muted" font-size="11" xml:space="preserve" text-anchor="middle">Fri</text>
+<rect x="278.00" y="288.96" width="16" height="42.04" rx="3" fill="#488c71"/>
+<text x="286.0" y="280.96" class="bright" font-size="12" xml:space="preserve" text-anchor="middle">194</text>
+<text x="286.0" y="347" class="muted" font-size="11" xml:space="preserve" text-anchor="middle">Sat</text>
+<rect x="326.00" y="311.06" width="16" height="19.94" rx="3" fill="#488c71"/>
+<text x="334.0" y="303.06" class="bright" font-size="12" xml:space="preserve" text-anchor="middle">92</text>
+<text x="334.0" y="347" class="muted" font-size="11" xml:space="preserve" text-anchor="middle">Sun</text>
+</svg>
