@@ -1,59 +1,40 @@
-<div align="center">
+# Edson Edwin Ninan
 
-### `edson@github ~ $ ./contributions.sh`
+I build backend systems and tools for Linux, browsers, and the cloud. Some of my favorite engineering problems start close to home. How do you send a 5 GB file across a room when the internet is down? How long should a Linux screen locker keep a recognition model in memory between unlocks?
 
-<img src="./contrib-heatmap.svg" width="860" alt="Edson's GitHub contribution calendar, refreshed daily" />
+[Portfolio](https://www.edsonedwinninan.online) · [LinkedIn](https://linkedin.com/in/edson-edwin-ninan) · [Email](mailto:edsonedwin01@gmail.com) · [LeetCode](https://leetcode.com/u/Edson-Edwin/)
 
-<br><br>
+## Open-source projects I build
 
-### `edson@github ~ $ whoami`
+| Project | Inside the implementation |
+| --- | --- |
+| **[DriftShare](https://github.com/Edson-Edwin/Driftshare)** · JavaScript, WebRTC | Moves files up to 5 GB between browsers on a local network. Each recipient can accept, cancel, or retry their own transfer. Large files stream to disk, and the host can resume eligible interrupted downloads. |
+| **[FaceLock](https://github.com/Edson-Edwin/linux-face-unlock)** · Linux, Rust, PAM | Opens the infrared camera while the recognition models load. A fresh process checks each unlock, while an optional service keeps model data warm between attempts. I measured when that service gives its memory back. [Benchmark data](https://github.com/Edson-Edwin/linux-face-unlock/blob/HEAD/benchmarks/model-cache.json) |
+| **[Terraform Provider for Zoho Catalyst](https://github.com/Edson-Edwin/terraform-provider-catalyst)** · Go, Terraform | A community provider in development for managing Catalyst infrastructure. The trial walks through deploying, updating, and removing an AppSail service in a development environment. [Try the provider](https://github.com/Edson-Edwin/terraform-provider-catalyst/blob/HEAD/examples/quickstart/README.md) |
+| **[Sheets Mailer](https://github.com/Edson-Edwin/Sheets_Mailer)** · TypeScript, Google Apps Script | A static site turns a spreadsheet into personalized email previews in the browser. It exports a script that checks quotas and requires a dry run before sending from the user's own Google account. |
+| **[Mandhi Calc](https://github.com/Edson-Edwin/mandhi-calc)** · JavaScript | Splits a group meal by the portions each person ate and the extras they shared. It reconciles the individual shares with the restaurant total, including tax and adjustments, entirely in the browser. |
 
-<table>
-  <tr>
-    <td valign="top"><img src="./edson-ascii.svg" width="370" alt="Animated monochrome ASCII portrait of Edson Edwin Ninan" /></td>
-    <td valign="top"><img src="./info-card.svg" width="490" alt="Edson Edwin Ninan — Software Developer focused on backend and cloud-native systems; Java, Spring Boot, Python, AWS, Docker, and Terraform" /></td>
-  </tr>
-</table>
+### Other projects and contributions
 
-**[Portfolio](https://www.edsonedwinninan.online) · [LinkedIn](https://linkedin.com/in/edson-edwin-ninan) · [Email](mailto:edsonedwin01@gmail.com) · [LeetCode](https://leetcode.com/u/Edson-Edwin/)**
+- **[LuxeStay](https://github.com/Edson-Edwin/Luxestay)** is a hotel management platform with a Django REST API, a Next.js frontend, and MySQL. **[RiderSync](https://github.com/Edson-Edwin/RiderSync)** is my ongoing ride-sharing project with Spring Boot and FastAPI.
+- **[Compass](https://github.com/Wikimedians-of-Kerala-UG-Technical/Compass-Fork/pull/4)** · My merged contribution changed how the article analysis service makes HTTP requests and added a Locust workload for testing it under load.
 
-</div>
+[Browse my repositories](https://github.com/Edson-Edwin?tab=repositories) · [Explore my merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AEdson-Edwin)
 
-### `edson@github ~ $ cat about.md`
+## GitHub activity
 
-I'm **Edson Edwin Ninan**, a Software Developer focused on **backend and cloud-native systems**. I build REST APIs and microservices with **Java, Spring Boot, and Python**, and deploy projects on **AWS** with **Docker, Terraform, and CI/CD**.
+![Daily contribution heatmap with active days, current streak, and longest streak](./contrib-heatmap.svg)
 
-Currently pursuing my **MCA at Amal Jyothi College of Engineering (CGPA: 8.86)**. My cloud and DevOps internship at **IPSR Solutions** covered AWS, Azure, Terraform, and Ansible.
+![Contributions by week and by day of the week over the displayed calendar](./activity-trends.svg)
 
-### `edson@github ~ $ ls stack/`
+### Trophy cabinet
 
-| Area | Technologies |
-|:---|:---|
-| Languages | Java, Python, JavaScript, Bash, HTML, CSS |
-| Backend | Spring Boot, Django, Django REST Framework, FastAPI |
-| Databases | PostgreSQL, MySQL, MongoDB |
-| Cloud & DevOps | AWS, Azure, Docker, Terraform, Ansible, Linux, GitHub Actions, Nginx |
-| Tools | Git, GitHub, VS Code, Postman |
+[![Edson's GitHub Profile Trophies across all available categories and ranks](https://trophy.ryglcloud.net/?username=Edson-Edwin&theme=onedark&row=4&column=4&margin-w=8&margin-h=8)](https://github.com/ryo-ma/github-profile-trophy)
 
-### `edson@github ~ $ ls projects/`
+[View my GitHub achievements](https://github.com/Edson-Edwin?tab=achievements) · [How the activity charts are generated](./scripts/README.md)
 
-| Project | Description | Stack |
-|---|---|---|
-| **LuxeStay** | Full-stack hotel management platform | Django REST Framework, Next.js, MySQL, AWS EC2, S3 |
-| **Rider Sync** | AI-powered ride-sharing platform (ongoing) | Spring Boot, FastAPI, PostgreSQL, Docker, Terraform, Gemini API |
-| **SkillSwap** | Peer-to-peer learning platform with real-time messaging | Java (Android), Django REST Framework, WebSockets, JWT |
-| **Docker Monitoring Stack** | Container and service monitoring setup | Docker, Prometheus-style monitoring |
-| **DevOps Automation Scripts** | Infrastructure automation utilities | Bash, Python |
+## About me
 
-### `edson@github ~ $ cat now.txt`
+<img src="./edson-ascii.svg" width="305" alt="Animated ASCII portrait of Edson Edwin Ninan" /> <img src="./info-card.svg" width="405" alt="Software developer working with Java, Spring Boot, Python, AWS, Docker, and Terraform" />
 
-- System design fundamentals
-- Backend API architecture and scalability
-- Cloud infrastructure and Infrastructure-as-Code
-- Data structures & algorithms practice
-
-### `edson@github ~ $ ./connect.sh`
-
-I'm open to Software Developer and Backend Engineer roles. Feel free to reach out via [LinkedIn](https://linkedin.com/in/edson-edwin-ninan) or [email](mailto:edsonedwin01@gmail.com).
-
-<sub>Portrait and cards are generated locally as animated SVGs. The contribution calendar refreshes daily through GitHub Actions. [Generation scripts](./scripts/README.md).</sub>
+I'm pursuing my MCA at Amal Jyothi College of Engineering (CGPA 8.86). During my cloud and DevOps internship at IPSR Solutions, I worked with AWS, Azure, Terraform, and Ansible. I'm open to software developer and backend engineering roles. [Get in touch](mailto:edsonedwin01@gmail.com).

@@ -1,6 +1,8 @@
 # Profile artwork
 
-The README embeds three self-contained SVGs. The original photo remains at
+The README embeds four local SVGs and a live GitHub Profile Trophy card.
+The trophy card uses a mirror listed by the project and includes all ranks and categories.
+The original photo remains at
 `profile-photo.jpg`; only the derived ASCII portrait appears on the profile.
 
 ## Regenerate the portrait and info card
@@ -32,6 +34,7 @@ token are needed.
 ```sh
 python scripts/fetch_contributions.py
 python scripts/render_heatmap_svg.py
+python scripts/render_activity_svg.py
 ```
 
 The fetcher reads GitHub's public contribution HTML, including tooltip counts,
@@ -39,12 +42,14 @@ and validates a complete, contiguous calendar before replacing the saved JSON.
 If fetching or parsing fails, the workflow stops and retains the last committed
 graph. Dates follow UTC. Streaks are calculated within the displayed calendar;
 an unfinished zero-contribution day does not break yesterday's current streak.
+The activity chart groups the same daily counts into Monday-starting weeks and
+weekday totals. The first and last weeks cover only dates in the calendar.
 
 `.github/workflows/update-profile-art.yml` refreshes the calendar daily at
 06:17 UTC (11:47 IST), on relevant changes pushed to `main`, or when manually run
 from the repository's Actions tab. GitHub schedules can be delayed. The workflow
 uses the repository's built-in token with `contents: write` to commit only the
-calendar JSON and heatmap. No portrait dependencies are installed in CI.
+calendar JSON, heatmap, and activity chart. No portrait dependencies are installed in CI.
 
 Commit and push the source files and generated SVGs to enable this on GitHub.
 The public contribution HTML is an undocumented interface; a markup change may
