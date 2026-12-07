@@ -1,6 +1,6 @@
 # Edson Edwin Ninan
 
-I build backend systems and tools for Linux, browsers, and the cloud. Some of my favorite engineering problems start close to home. How do you send a 5 GB file across a room when the internet is down? How long should a Linux screen locker keep a recognition model in memory between unlocks?
+I like building scalable backends and figuring out what happens to an API as traffic grows. Cloud infrastructure and DevOps are the parts I keep coming back to. On RiderSync, that means making a group of services easy for someone else to host. On Compass, it meant rethinking how we fetch Wikipedia data and testing the article service under load.
 
 [Portfolio](https://www.edsonedwinninan.online) · [LinkedIn](https://linkedin.com/in/edson-edwin-ninan) · [Email](mailto:edsonedwin01@gmail.com) · [LeetCode](https://leetcode.com/u/Edson-Edwin/)
 
@@ -8,16 +8,16 @@ I build backend systems and tools for Linux, browsers, and the cloud. Some of my
 
 | Project | Inside the implementation |
 | --- | --- |
+| **[RiderSync](https://github.com/Edson-Edwin/RiderSync)** · Docker Compose, Nginx | My self-hostable platform for motorcycle clubs. Riders plan routes, share live locations, and check in at regroup stops. An Nginx gateway routes requests to the backend services, and the hosting guide walks through bringing them online in order. [Self-host RiderSync](https://github.com/Edson-Edwin/RiderSync/blob/HEAD/docs/HOSTING_STEP_BY_STEP.md) |
+| **[Compass](https://github.com/Wikimedians-of-Kerala-UG-Technical/Compass)** · Python, HTTPX, Locust | A community project that helps Wikipedia editors find articles needing work. I added caching and concurrent requests to the article backend, then wrote a Locust workload to exercise it under load. [My merged contribution](https://github.com/Wikimedians-of-Kerala-UG-Technical/Compass-Fork/pull/4) |
 | **[DriftShare](https://github.com/Edson-Edwin/Driftshare)** · JavaScript, WebRTC | Moves files up to 5 GB between browsers on a local network. Each recipient can accept, cancel, or retry their own transfer. Large files stream to disk, and the host can resume eligible interrupted downloads. |
 | **[FaceLock](https://github.com/Edson-Edwin/linux-face-unlock)** · Linux, Rust, PAM | Opens the infrared camera while the recognition models load. A fresh process checks each unlock, while an optional service keeps model data warm between attempts. I measured when that service gives its memory back. [Benchmark data](https://github.com/Edson-Edwin/linux-face-unlock/blob/HEAD/benchmarks/model-cache.json) |
+| **[Hyprland dotfiles](https://github.com/Edson-Edwin/dots-hyprland)** · Fedora, Lua, Quickshell | My Fedora desktop builds on end-4’s Illogical Impulse shell. I added a system monitor that stops sampling when its panel closes and a presentation shortcut that mirrors my laptop onto a projector while keeping my workspaces in place. [Edson edition guide](https://github.com/Edson-Edwin/dots-hyprland/blob/HEAD/EDSON.md) |
 | **[Terraform Provider for Zoho Catalyst](https://github.com/Edson-Edwin/terraform-provider-catalyst)** · Go, Terraform | A community provider in development for managing Catalyst infrastructure. The trial walks through deploying, updating, and removing an AppSail service in a development environment. [Try the provider](https://github.com/Edson-Edwin/terraform-provider-catalyst/blob/HEAD/examples/quickstart/README.md) |
 | **[Sheets Mailer](https://github.com/Edson-Edwin/Sheets_Mailer)** · TypeScript, Google Apps Script | A static site turns a spreadsheet into personalized email previews in the browser. It exports a script that checks quotas and requires a dry run before sending from the user's own Google account. |
 | **[Mandhi Calc](https://github.com/Edson-Edwin/mandhi-calc)** · JavaScript | Splits a group meal by the portions each person ate and the extras they shared. It reconciles the individual shares with the restaurant total, including tax and adjustments, entirely in the browser. |
 
-### Other projects and contributions
-
-- **[LuxeStay](https://github.com/Edson-Edwin/Luxestay)** is a hotel management platform with a Django REST API, a Next.js frontend, and MySQL. **[RiderSync](https://github.com/Edson-Edwin/RiderSync)** is my ongoing ride-sharing project with Spring Boot and FastAPI.
-- **[Compass](https://github.com/Wikimedians-of-Kerala-UG-Technical/Compass-Fork/pull/4)** · My merged contribution changed how the article analysis service makes HTTP requests and added a Locust workload for testing it under load.
+I also built **[LuxeStay](https://github.com/Edson-Edwin/Luxestay)**, a hotel management platform with a Django REST API, a Next.js frontend, and MySQL.
 
 [Browse my repositories](https://github.com/Edson-Edwin?tab=repositories) · [Explore my merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AEdson-Edwin)
 
