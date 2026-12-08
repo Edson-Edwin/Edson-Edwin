@@ -30,13 +30,13 @@ I also built **[LuxeStay](https://github.com/Edson-Edwin/Luxestay)**, a hotel ma
 
 | Merged | Project | What changed | Pull request |
 | --- | --- | --- | --- |
-| 2026-12-08 | [Sculta](https://github.com/wrong-nebula/sculta) | Fixed the npm package’s WebAssembly loader so a valid module loads even when the server adds parameters to the `Content-Type` header or changes its capitalization. | [#344](https://github.com/wrong-nebula/sculta/pull/344) |
+| 2026-12-08 | [Sculta](https://github.com/wrong-nebula/sculta)<br>13.6k ★ | Fixed the npm package’s WebAssembly loader so a valid module loads even when the server adds parameters to the `Content-Type` header or changes its capitalization. | [#344](https://github.com/wrong-nebula/sculta/pull/344) |
 
 ### Latest verified top-30 contributor positions
 
 | Project | Stars | Position by commits | Merged PRs |
 | --- | ---: | ---: | ---: |
-| Sculta | 13,621 | [#23](https://github.com/wrong-nebula/sculta/graphs/contributors?all=1) | [1](https://github.com/wrong-nebula/sculta/pulls?q=is%3Apr+is%3Amerged+author%3AEdson-Edwin) |
+| Sculta | 13.6k | [#23](https://github.com/wrong-nebula/sculta/graphs/contributors?all=1) | [1](https://github.com/wrong-nebula/sculta/pulls?q=is%3Apr+is%3Amerged+author%3AEdson-Edwin) |
 
 On 2026-12-08, GitHub’s all-time contributors graph for Sculta’s `main` branch listed me at #23 with one commit. Several contributors shared that commit count.
 
