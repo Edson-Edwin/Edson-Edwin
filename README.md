@@ -30,15 +30,18 @@ I also built **[LuxeStay](https://github.com/Edson-Edwin/Luxestay)**, a hotel ma
 
 | Merged | Project | What changed | Pull request |
 | --- | --- | --- | --- |
-| 2026-12-08 | [Sculta](https://github.com/wrong-nebula/sculta)<br>13.6k ★ | Fixed the npm package’s WebAssembly loader so a valid module loads even when the server adds parameters to the `Content-Type` header or changes its capitalization. | [#344](https://github.com/wrong-nebula/sculta/pull/344) |
+| 2026-12-09 | [rust-anything](https://github.com/erkamyaman/rust-anything)<br>15.7k ★ | Fixed the Java and Kotlin scanner so it recognizes output written through method references such as `System.err::println` and preserves that behavior when deciding which functions can move to Rust. | [#1999](https://github.com/erkamyaman/rust-anything/pull/1999) |
+| 2026-12-09 | [Game-Anything](https://github.com/HKUDS/Game-Anything)<br>5k ★ | Clarified in the English and Chinese READMEs that people play the GameHub games directly, while their agents compete in AGX arenas. | [#15](https://github.com/HKUDS/Game-Anything/pull/15) |
+| 2026-12-08 | [Sculta](https://github.com/wrong-nebula/sculta)<br>16.2k ★ | Fixed the npm package’s WebAssembly loader so a valid module loads even when the server adds parameters to the `Content-Type` header or changes its capitalization. | [#344](https://github.com/wrong-nebula/sculta/pull/344) |
 
 ### Latest verified top-30 contributor positions
 
 | Project | Stars | Position by commits | Merged PRs |
 | --- | ---: | ---: | ---: |
-| Sculta | 13.6k | [#23](https://github.com/wrong-nebula/sculta/graphs/contributors?all=1) | [1](https://github.com/wrong-nebula/sculta/pulls?q=is%3Apr+is%3Amerged+author%3AEdson-Edwin) |
+| Game-Anything | 5k | [#13](https://github.com/HKUDS/Game-Anything/graphs/contributors?all=1) | [1](https://github.com/HKUDS/Game-Anything/pulls?q=is%3Apr+is%3Amerged+author%3AEdson-Edwin) |
+| Sculta | 16.2k | [#24](https://github.com/wrong-nebula/sculta/graphs/contributors?all=1) | [1](https://github.com/wrong-nebula/sculta/pulls?q=is%3Apr+is%3Amerged+author%3AEdson-Edwin) |
 
-On 2026-12-08, GitHub’s all-time contributors graph for Sculta’s `main` branch listed me at #23 with one commit. Several contributors shared that commit count.
+Verified on 2026-12-10 using GitHub’s all-time contributor graphs for the default branch. I had one commit in each project, tied with other contributors. The positions above follow GitHub’s displayed order.
 
 ## GitHub activity
 
