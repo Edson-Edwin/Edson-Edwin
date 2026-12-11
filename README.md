@@ -4,16 +4,9 @@ I build backend services and like figuring out where they slow down. Cloud infra
 
 ## Open-source projects I build
 
-### Odyssey · Linux file explorer in Rust and GTK4
-
-**100,000 files listed in 0.42 seconds.** Odyssey was the fastest of the three Linux file managers we tested. On the same Fedora workstation with a warm filesystem cache, median time from launch until the full file count appeared was **0.42 s for Odyssey**, **2.48 s for KDE Dolphin**, and **4.17 s for GNOME Files (Nautilus)**.
-
-I changed the directory scanner to store short filenames directly in each entry and reuse a buffer while reading the folder. On a separate 100,000-file scan with short names, that cut Rust allocations and reallocations from **200,804 to 21**. [Explore Odyssey](https://github.com/Kochi-Labs/odyssey) · [Benchmark setup and results](https://github.com/Kochi-Labs/odyssey/blob/17228f31a5312fc6a6daab64f0981ffd5fc811fa/README.md#benchmark-details)
-
-### Backend and cloud projects
-
 | Project | Inside the implementation |
 | --- | --- |
+| **[Odyssey](https://github.com/Kochi-Labs/odyssey)**<br>Linux file explorer · Rust, GTK4 | **100,000 files listed in 0.42 s** · Dolphin 2.48 s · Nautilus 4.17 s<br>Median time from launch to the full file count on the same Fedora workstation with a warm filesystem cache. In a separate scan of 100,000 short filenames, storing names directly in directory entries and reusing a buffer cut allocations and reallocations from 200,804 to 21. [Benchmark details](https://github.com/Kochi-Labs/odyssey/blob/17228f31a5312fc6a6daab64f0981ffd5fc811fa/README.md#benchmark-details) |
 | **[RiderSync](https://github.com/Edson-Edwin/RiderSync)** · Docker Compose, Nginx | My self-hostable platform for motorcycle clubs. Riders plan routes, share live locations, and check in at regroup stops. An Nginx gateway routes requests to the backend services, and the hosting guide walks through bringing them online in order. [Self-host RiderSync](https://github.com/Edson-Edwin/RiderSync/blob/HEAD/docs/HOSTING_STEP_BY_STEP.md) |
 | **[Compass](https://github.com/Wikimedians-of-Kerala-UG-Technical/Compass)** · Python, HTTPX, Locust | Helps Wikipedia editors find articles to improve. I moved article analysis to async HTTP. In a local test with a simulated Wikipedia response, the first analysis made one API request. Repeating it for the same title made zero. [Merged contribution](https://github.com/Wikimedians-of-Kerala-UG-Technical/Compass-Fork/pull/4) |
 | **[Terraform Provider for Zoho Catalyst](https://github.com/Edson-Edwin/terraform-provider-catalyst)** · Go, Terraform | A community provider for managing Catalyst infrastructure. In a live development test, Terraform provisioned an AppSail service, a NoSQL item, and a private storage object. A second plan showed no changes, and teardown removed all three. [Test result](https://github.com/Edson-Edwin/terraform-provider-catalyst/blob/e428e2dbf77584bf508bfdb0be6f11f70d009338/API_COVERAGE.md?plain=1#L608) · [Try the provider](https://github.com/Edson-Edwin/terraform-provider-catalyst/blob/HEAD/examples/quickstart/README.md) |
