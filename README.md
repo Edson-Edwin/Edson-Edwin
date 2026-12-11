@@ -1,8 +1,16 @@
-I like building scalable backends and figuring out what happens to an API as traffic grows. Cloud infrastructure and DevOps are the parts I keep coming back to. On RiderSync, that means making a group of services easy for someone else to host. On Compass, it meant rethinking how we fetch Wikipedia data and testing the article service under load.
+I build backend services and like figuring out where they slow down. Cloud infrastructure and DevOps are the parts I keep coming back to. On RiderSync, a slow database write could hold up the next live location update, so I moved those writes off the broadcast path. [How RiderSync handles live tracking](https://github.com/Edson-Edwin/RiderSync/blob/HEAD/docs/API_PERFORMANCE.md#live-sharing)
 
 [Portfolio](https://www.edsonedwinninan.online) · [LinkedIn](https://linkedin.com/in/edson-edwin-ninan) · [Email](mailto:edsonedwin01@gmail.com) · [LeetCode](https://leetcode.com/u/Edson-Edwin/)
 
 ## Open-source projects I build
+
+### Odyssey · Linux file explorer in Rust and GTK4
+
+**100,000 files listed in 0.42 seconds.** Odyssey was the fastest of the three Linux file managers we tested. On the same Fedora workstation with a warm filesystem cache, median time from launch until the full file count appeared was **0.42 s for Odyssey**, **2.48 s for KDE Dolphin**, and **4.17 s for GNOME Files (Nautilus)**.
+
+I changed the directory scanner to store short filenames directly in each entry and reuse a buffer while reading the folder. On a separate 100,000-file scan with short names, that cut Rust allocations and reallocations from **200,804 to 21**. [Explore Odyssey](https://github.com/Kochi-Labs/odyssey) · [Benchmark setup and results](https://github.com/Kochi-Labs/odyssey/blob/17228f31a5312fc6a6daab64f0981ffd5fc811fa/README.md#benchmark-details)
+
+### Backend and cloud projects
 
 | Project | Inside the implementation |
 | --- | --- |
