@@ -29,12 +29,10 @@ I also built **[LuxeStay](https://github.com/Edson-Edwin/Luxestay)**, a hotel ma
 
 ### Selected merged contributions
 
-| Merged | Project | What changed | Pull request |
+| Merged | Project | What changed | Pull requests |
 | --- | --- | --- | --- |
-| 2026-12-12 | [rust-anything](https://github.com/erkamyaman/rust-anything)<br>16.3k ★ | Fixed the Swift scanner so functions that read the process ID, user ID, or hostname stay in Swift. Pure functions with the same names can still move to Rust. | [#2171](https://github.com/erkamyaman/rust-anything/pull/2171) |
-| 2026-12-12 | [rust-anything](https://github.com/erkamyaman/rust-anything)<br>16.3k ★ | Fixed the Go scanner to recognize reads of `os.Args`, so a recording can’t mistake one run’s command-line arguments for a result a Rust port should reproduce. | [#2163](https://github.com/erkamyaman/rust-anything/pull/2163) |
+| 2026-12-12, 2026-12-09 | [rust-anything](https://github.com/erkamyaman/rust-anything)<br>16.3k ★ | Fixed the scanner across four languages. Swift functions that read process or host information and Go functions that read `os.Args` stay in their original language. Java and Kotlin output through method references such as `System.err::println` is now recognized. | [#2171](https://github.com/erkamyaman/rust-anything/pull/2171), [#2163](https://github.com/erkamyaman/rust-anything/pull/2163), [#1999](https://github.com/erkamyaman/rust-anything/pull/1999) |
 | 2026-12-12 | [LangBot](https://github.com/langbot-app/LangBot)<br>23.6k ★ | Fixed the plugin generator so descriptions containing quotes, colons, or `#` survive the trip from user input to the packaged YAML manifest. | [#3491](https://github.com/langbot-app/LangBot/pull/3491) |
-| 2026-12-09 | [rust-anything](https://github.com/erkamyaman/rust-anything)<br>16.3k ★ | Fixed the Java and Kotlin scanner so it recognizes output written through method references such as `System.err::println` and preserves that behavior when deciding which functions can move to Rust. | [#1999](https://github.com/erkamyaman/rust-anything/pull/1999) |
 | 2026-12-09 | [Game-Anything](https://github.com/HKUDS/Game-Anything)<br>5k ★ | Clarified in the English and Chinese READMEs that people play the GameHub games directly, while their agents compete in AGX arenas. | [#15](https://github.com/HKUDS/Game-Anything/pull/15) |
 | 2026-12-08 | [Sculta](https://github.com/wrong-nebula/sculta)<br>16.2k ★ | Fixed the npm package’s WebAssembly loader so a valid module loads even when the server adds parameters to the `Content-Type` header or changes its capitalization. | [#344](https://github.com/wrong-nebula/sculta/pull/344) |
 
