@@ -1,5 +1,7 @@
 I build microservices and enjoy figuring out how to scale them. My interests are backend engineering, cloud infrastructure, and DevOps. On RiderSync, a slow database write could hold up the next live location update, so I moved those writes off the broadcast path. [How RiderSync handles live tracking](https://github.com/Edson-Edwin/RiderSync/blob/HEAD/docs/API_PERFORMANCE.md#live-sharing)
 
+I'm pursuing postgraduation in Computer Application at Amal Jyothi College of Engineering (CGPA 8.86).
+
 [Portfolio](https://www.edsonedwinninan.online) · [LinkedIn](https://linkedin.com/in/edson-edwin-ninan) · [Email](mailto:edsonedwin01@gmail.com) · [LeetCode](https://leetcode.com/u/Edson-Edwin/)
 
 ## Open-source projects I build
@@ -36,15 +38,6 @@ I also built **[LuxeStay](https://github.com/Edson-Edwin/Luxestay)**, a hotel ma
 | 2026-12-09 | [Game-Anything](https://github.com/HKUDS/Game-Anything)<br>5k ★ | Clarified in the English and Chinese READMEs that people play the GameHub games directly, while their agents compete in AGX arenas. | [#15](https://github.com/HKUDS/Game-Anything/pull/15) |
 | 2026-12-08 | [Sculta](https://github.com/wrong-nebula/sculta)<br>16.2k ★ | Fixed the npm package’s WebAssembly loader so a valid module loads even when the server adds parameters to the `Content-Type` header or changes its capitalization. | [#344](https://github.com/wrong-nebula/sculta/pull/344) |
 
-### Latest verified top-30 contributor positions
-
-| Project | Stars | Position by commits | Merged PRs |
-| --- | ---: | ---: | ---: |
-| Game-Anything | 5k | [#13](https://github.com/HKUDS/Game-Anything/graphs/contributors?all=1) | [1](https://github.com/HKUDS/Game-Anything/pulls?q=is%3Apr+is%3Amerged+author%3AEdson-Edwin) |
-| Sculta | 16.2k | [#24](https://github.com/wrong-nebula/sculta/graphs/contributors?all=1) | [1](https://github.com/wrong-nebula/sculta/pulls?q=is%3Apr+is%3Amerged+author%3AEdson-Edwin) |
-
-Verified on 2026-12-10 using GitHub’s all-time contributor graphs for the default branch. I had one commit in each project, tied with other contributors. The positions above follow GitHub’s displayed order.
-
 ## GitHub activity
 
 <picture>
@@ -62,9 +55,3 @@ Verified on 2026-12-10 using GitHub’s all-time contributor graphs for the defa
 [![Edson's GitHub Profile Trophies across all available categories and ranks](https://trophy.ryglcloud.net/?username=Edson-Edwin&theme=darkhub&row=6&column=5&margin-w=6&margin-h=6)](https://github.com/ryo-ma/github-profile-trophy)
 
 [View my GitHub achievements](https://github.com/Edson-Edwin?tab=achievements) · [How the activity charts are generated](./scripts/README.md)
-
-## About me
-
-<img src="./edson-ascii.svg" width="305" alt="Animated ASCII portrait of Edson Edwin Ninan" /> <img src="./info-card.svg" width="405" alt="Software developer working with Java, Spring Boot, Python, AWS, Docker, and Terraform" />
-
-I'm pursuing my MCA at Amal Jyothi College of Engineering (CGPA 8.86). During my cloud and DevOps internship at IPSR Solutions, I worked with AWS, Azure, Terraform, and Ansible. I'm open to software developer and backend engineering roles. [Get in touch](mailto:edsonedwin01@gmail.com).
