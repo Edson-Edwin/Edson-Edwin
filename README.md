@@ -39,20 +39,11 @@ I also built **[LuxeStay](https://github.com/Edson-Edwin/Luxestay)**, a hotel ma
 
 | Merged | Project | What changed | Pull requests |
 | --- | --- | --- | --- |
-| 2026-12-13 | [Obscura](https://github.com/h4ckf0r0day/obscura)<br>41k ★ | Corrected the benchmark instructions so contributors can run all 33 obstacle course stages from the Obscura repository root using the same fixtures as CI. | [#1895](https://github.com/h4ckf0r0day/obscura/pull/1895) |
-| 2026-12-13<br>2026-12-12<br>2026-12-09 | [rust-anything](https://github.com/erkamyaman/rust-anything)<br>16.5k ★ | Mapped Python’s `typing.Text` to Rust `String` and fixed duplicate Python extension entry points in PyO3 workspaces. The bridge now explains why anonymous Go structs stay in Go and recognizes more Java callers it can port. The scanner detects Swift process and host reads, Go’s `os.Args`, and Java and Kotlin print method references. The CLI names the crate to record when a recording is missing. | [#2256](https://github.com/erkamyaman/rust-anything/pull/2256), [#2265](https://github.com/erkamyaman/rust-anything/pull/2265), [#2253](https://github.com/erkamyaman/rust-anything/pull/2253), [#2250](https://github.com/erkamyaman/rust-anything/pull/2250), [#2226](https://github.com/erkamyaman/rust-anything/pull/2226), [#2171](https://github.com/erkamyaman/rust-anything/pull/2171), [#2163](https://github.com/erkamyaman/rust-anything/pull/2163), [#1999](https://github.com/erkamyaman/rust-anything/pull/1999) |
-| 2026-12-12 | [LangBot](https://github.com/langbot-app/LangBot)<br>24.4k ★ | Fixed the plugin generator so descriptions containing quotes, colons, or `#` survive the trip from user input to the packaged YAML manifest. | [#3491](https://github.com/langbot-app/LangBot/pull/3491) |
-| 2026-12-09 | [Game-Anything](https://github.com/HKUDS/Game-Anything)<br>6.9k ★ | Clarified in the English and Chinese READMEs that people play the GameHub games directly, while their agents compete in AGX arenas. | [#15](https://github.com/HKUDS/Game-Anything/pull/15) |
-| 2026-12-08 | [Sculta](https://github.com/wrong-nebula/sculta)<br>22.7k ★ | Fixed the npm package’s WebAssembly loader so a valid module loads even when the server adds parameters to the `Content-Type` header or changes its capitalization. | [#344](https://github.com/wrong-nebula/sculta/pull/344) |
-
-### Latest verified top-30 contributor positions
-
-Checked on 13 December 2026. Ties follow GitHub’s list order.
-
-| Project | Stars | Position by commits | Merged PRs |
-| --- | --- | --- | --- |
-| Game-Anything | 6.9k | [#10](https://github.com/HKUDS/Game-Anything/graphs/contributors?all=1) · 1 commit | [1](https://github.com/HKUDS/Game-Anything/pulls?q=is%3Apr+is%3Amerged+author%3AEdson-Edwin) |
-| rust-anything | 16.5k | [#30](https://github.com/erkamyaman/rust-anything/graphs/contributors?all=1) · 8 commits | [8](https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+is%3Amerged+author%3AEdson-Edwin) |
+| 2026-12-13 | [Obscura](https://github.com/h4ckf0r0day/obscura) | Corrected the benchmark instructions so contributors can run all 33 obstacle course stages from the Obscura repository root using the same fixtures as CI. | [#1895](https://github.com/h4ckf0r0day/obscura/pull/1895) |
+| 2026-12-13<br>2026-12-12<br>2026-12-09 | [rust-anything](https://github.com/erkamyaman/rust-anything) | Mapped Python’s `typing.Text` to Rust `String` and fixed duplicate Python extension entry points in PyO3 workspaces. The bridge now explains why anonymous Go structs stay in Go and recognizes more Java callers it can port. The scanner detects Swift process and host reads, Go’s `os.Args`, and Java and Kotlin print method references. The CLI names the crate to record when a recording is missing. | [#2256](https://github.com/erkamyaman/rust-anything/pull/2256), [#2265](https://github.com/erkamyaman/rust-anything/pull/2265), [#2253](https://github.com/erkamyaman/rust-anything/pull/2253), [#2250](https://github.com/erkamyaman/rust-anything/pull/2250), [#2226](https://github.com/erkamyaman/rust-anything/pull/2226), [#2171](https://github.com/erkamyaman/rust-anything/pull/2171), [#2163](https://github.com/erkamyaman/rust-anything/pull/2163), [#1999](https://github.com/erkamyaman/rust-anything/pull/1999) |
+| 2026-12-12 | [LangBot](https://github.com/langbot-app/LangBot) | Fixed the plugin generator so descriptions containing quotes, colons, or `#` survive the trip from user input to the packaged YAML manifest. | [#3491](https://github.com/langbot-app/LangBot/pull/3491) |
+| 2026-12-09 | [Game-Anything](https://github.com/HKUDS/Game-Anything) | Clarified in the English and Chinese READMEs that people play the GameHub games directly, while their agents compete in AGX arenas. | [#15](https://github.com/HKUDS/Game-Anything/pull/15) |
+| 2026-12-08 | [Sculta](https://github.com/wrong-nebula/sculta) | Fixed the npm package’s WebAssembly loader so a valid module loads even when the server adds parameters to the `Content-Type` header or changes its capitalization. | [#344](https://github.com/wrong-nebula/sculta/pull/344) |
 
 ## GitHub activity
 
@@ -66,8 +57,4 @@ Checked on 13 December 2026. Ties follow GitHub’s list order.
   <img src="./activity-trends.svg" width="800" alt="Contributions by week and by day of the week over the displayed calendar">
 </picture>
 
-### GitHub trophies
-
-[![Edson's GitHub Profile Trophies across all available categories and ranks](https://trophy.ryglcloud.net/?username=Edson-Edwin&theme=darkhub&row=6&column=5&margin-w=6&margin-h=6)](https://github.com/ryo-ma/github-profile-trophy)
-
-[View my GitHub achievements](https://github.com/Edson-Edwin?tab=achievements) · [How the activity charts are generated](./scripts/README.md)
+[How the activity charts are generated](./scripts/README.md)
