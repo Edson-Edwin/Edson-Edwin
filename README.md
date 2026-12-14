@@ -1,8 +1,10 @@
 # Edson Edwin Ninan
 
-I build backend services and cloud infrastructure. I’m looking for a backend engineering role where I can work on distributed systems and deployment automation.
+I’m a **software engineer** who loves figuring out what slows people down and building tools to help. I’m looking for a role where I can work directly with users, build the first version, and keep improving it after deployment.
 
-On RiderSync, a slow database write could delay the next live location update. I moved writes to a separate queue that keeps only the latest pending location, so riders can keep broadcasting while the database catches up. [How RiderSync handles live tracking](https://github.com/Edson-Edwin/RiderSync/blob/HEAD/docs/API_PERFORMANCE.md#live-sharing)
+I build microservices, automate cloud infrastructure, and explore ways to integrate AI into everyday workflows. One of my favorite problems in distributed systems is keeping an app responsive when one part slows down.
+
+On **RiderSync**, my app for motorcycle clubs, a slow database write could delay the next live location update. I moved writes to a separate queue that keeps only the latest pending location, so riders can keep sharing their positions while the database catches up. [How RiderSync handles live tracking](https://github.com/Edson-Edwin/RiderSync/blob/HEAD/docs/API_PERFORMANCE.md#live-sharing)
 
 MCA · Amal Jyothi College of Engineering · CGPA 8.86
 
