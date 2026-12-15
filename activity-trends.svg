@@ -7,67 +7,68 @@
 <path d="M52 66H458" stroke="#303a45"/>
 <text x="44" y="147" class="muted" font-size="11" xml:space="preserve" text-anchor="end">0</text>
 <path d="M52 143H458" stroke="#303a45"/>
-<polygon points="52,143 52.00,142.74 59.81,141.45 67.62,143.00 75.42,143.00 83.23,143.00 91.04,142.48 98.85,141.20 106.65,142.74 114.46,134.50 122.27,139.91 130.08,141.20 137.88,140.68 145.69,141.71 153.50,140.68 161.31,139.91 169.12,143.00 176.92,143.00 184.73,141.97 192.54,143.00 200.35,142.74 208.15,143.00 215.96,137.08 223.77,143.00 231.58,143.00 239.38,137.08 247.19,143.00 255.00,143.00 262.81,143.00 270.62,137.33 278.42,139.91 286.23,141.45 294.04,140.68 301.85,141.45 309.65,140.94 317.46,140.94 325.27,128.32 333.08,140.42 340.88,141.20 348.69,141.45 356.50,138.11 364.31,134.76 372.12,129.87 379.92,136.56 387.73,138.11 395.54,130.64 403.35,79.13 411.15,131.67 418.96,139.39 426.77,105.40 434.58,130.38 442.38,120.08 450.19,138.11 458.00,66.00 458,143" fill="#19342c"/>
-<polyline points="52.00,142.74 59.81,141.45 67.62,143.00 75.42,143.00 83.23,143.00 91.04,142.48 98.85,141.20 106.65,142.74 114.46,134.50 122.27,139.91 130.08,141.20 137.88,140.68 145.69,141.71 153.50,140.68 161.31,139.91 169.12,143.00 176.92,143.00 184.73,141.97 192.54,143.00 200.35,142.74 208.15,143.00 215.96,137.08 223.77,143.00 231.58,143.00 239.38,137.08 247.19,143.00 255.00,143.00 262.81,143.00 270.62,137.33 278.42,139.91 286.23,141.45 294.04,140.68 301.85,141.45 309.65,140.94 317.46,140.94 325.27,128.32 333.08,140.42 340.88,141.20 348.69,141.45 356.50,138.11 364.31,134.76 372.12,129.87 379.92,136.56 387.73,138.11 395.54,130.64 403.35,79.13 411.15,131.67 418.96,139.39 426.77,105.40 434.58,130.38 442.38,120.08 450.19,138.11 458.00,66.00" fill="none" stroke="#7ee787" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="52,143 52.00,142.74 59.66,141.45 67.32,143.00 74.98,143.00 82.64,143.00 90.30,142.48 97.96,141.20 105.62,142.74 113.28,134.50 120.94,139.91 128.60,141.20 136.26,140.68 143.92,141.71 151.58,140.68 159.25,139.91 166.91,143.00 174.57,143.00 182.23,141.97 189.89,143.00 197.55,142.74 205.21,143.00 212.87,137.08 220.53,143.00 228.19,143.00 235.85,137.08 243.51,143.00 251.17,143.00 258.83,143.00 266.49,137.33 274.15,139.91 281.81,141.45 289.47,140.68 297.13,141.45 304.79,140.94 312.45,140.94 320.11,128.32 327.77,140.42 335.43,141.20 343.09,141.45 350.75,138.11 358.42,134.76 366.08,129.87 373.74,136.56 381.40,138.11 389.06,130.64 396.72,79.13 404.38,131.67 412.04,139.39 419.70,105.40 427.36,130.38 435.02,120.08 442.68,138.11 450.34,66.00 458.00,139.39 458,143" fill="#19342c"/>
+<polyline points="52.00,142.74 59.66,141.45 67.32,143.00 74.98,143.00 82.64,143.00 90.30,142.48 97.96,141.20 105.62,142.74 113.28,134.50 120.94,139.91 128.60,141.20 136.26,140.68 143.92,141.71 151.58,140.68 159.25,139.91 166.91,143.00 174.57,143.00 182.23,141.97 189.89,143.00 197.55,142.74 205.21,143.00 212.87,137.08 220.53,143.00 228.19,143.00 235.85,137.08 243.51,143.00 251.17,143.00 258.83,143.00 266.49,137.33 274.15,139.91 281.81,141.45 289.47,140.68 297.13,141.45 304.79,140.94 312.45,140.94 320.11,128.32 327.77,140.42 335.43,141.20 343.09,141.45 350.75,138.11 358.42,134.76 366.08,129.87 373.74,136.56 381.40,138.11 389.06,130.64 396.72,79.13 404.38,131.67 412.04,139.39 419.70,105.40 427.36,130.38 435.02,120.08 442.68,138.11 450.34,66.00 458.00,139.39" fill="none" stroke="#7ee787" stroke-width="2.5" stroke-linejoin="round"/>
 <circle cx="52.00" cy="142.74" r="3.5" fill="transparent"><title>Week of 2025-12-08: 1 contributions</title></circle>
-<circle cx="59.81" cy="141.45" r="3.5" fill="transparent"><title>Week of 2025-12-15: 6 contributions</title></circle>
-<circle cx="67.62" cy="143.00" r="3.5" fill="transparent"><title>Week of 2025-12-22: 0 contributions</title></circle>
-<circle cx="75.42" cy="143.00" r="3.5" fill="transparent"><title>Week of 2025-12-29: 0 contributions</title></circle>
-<circle cx="83.23" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-01-05: 0 contributions</title></circle>
-<circle cx="91.04" cy="142.48" r="3.5" fill="transparent"><title>Week of 2026-01-12: 2 contributions</title></circle>
-<circle cx="98.85" cy="141.20" r="3.5" fill="transparent"><title>Week of 2026-01-19: 7 contributions</title></circle>
-<circle cx="106.65" cy="142.74" r="3.5" fill="transparent"><title>Week of 2026-01-26: 1 contributions</title></circle>
-<circle cx="114.46" cy="134.50" r="3.5" fill="transparent"><title>Week of 2026-02-02: 33 contributions</title></circle>
-<circle cx="122.27" cy="139.91" r="3.5" fill="transparent"><title>Week of 2026-02-09: 12 contributions</title></circle>
-<circle cx="130.08" cy="141.20" r="3.5" fill="transparent"><title>Week of 2026-02-16: 7 contributions</title></circle>
-<circle cx="137.88" cy="140.68" r="3.5" fill="transparent"><title>Week of 2026-02-23: 9 contributions</title></circle>
-<circle cx="145.69" cy="141.71" r="3.5" fill="transparent"><title>Week of 2026-03-02: 5 contributions</title></circle>
-<circle cx="153.50" cy="140.68" r="3.5" fill="transparent"><title>Week of 2026-03-09: 9 contributions</title></circle>
-<circle cx="161.31" cy="139.91" r="3.5" fill="transparent"><title>Week of 2026-03-16: 12 contributions</title></circle>
-<circle cx="169.12" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-03-23: 0 contributions</title></circle>
-<circle cx="176.92" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-03-30: 0 contributions</title></circle>
-<circle cx="184.73" cy="141.97" r="3.5" fill="transparent"><title>Week of 2026-04-06: 4 contributions</title></circle>
-<circle cx="192.54" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-04-13: 0 contributions</title></circle>
-<circle cx="200.35" cy="142.74" r="3.5" fill="transparent"><title>Week of 2026-04-20: 1 contributions</title></circle>
-<circle cx="208.15" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-04-27: 0 contributions</title></circle>
-<circle cx="215.96" cy="137.08" r="3.5" fill="transparent"><title>Week of 2026-05-04: 23 contributions</title></circle>
-<circle cx="223.77" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-05-11: 0 contributions</title></circle>
-<circle cx="231.58" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-05-18: 0 contributions</title></circle>
-<circle cx="239.38" cy="137.08" r="3.5" fill="transparent"><title>Week of 2026-05-25: 23 contributions</title></circle>
-<circle cx="247.19" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-06-01: 0 contributions</title></circle>
-<circle cx="255.00" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-06-08: 0 contributions</title></circle>
-<circle cx="262.81" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-06-15: 0 contributions</title></circle>
-<circle cx="270.62" cy="137.33" r="3.5" fill="transparent"><title>Week of 2026-06-22: 22 contributions</title></circle>
-<circle cx="278.42" cy="139.91" r="3.5" fill="transparent"><title>Week of 2026-06-29: 12 contributions</title></circle>
-<circle cx="286.23" cy="141.45" r="3.5" fill="transparent"><title>Week of 2026-07-06: 6 contributions</title></circle>
-<circle cx="294.04" cy="140.68" r="3.5" fill="transparent"><title>Week of 2026-07-13: 9 contributions</title></circle>
-<circle cx="301.85" cy="141.45" r="3.5" fill="transparent"><title>Week of 2026-07-20: 6 contributions</title></circle>
-<circle cx="309.65" cy="140.94" r="3.5" fill="transparent"><title>Week of 2026-07-27: 8 contributions</title></circle>
-<circle cx="317.46" cy="140.94" r="3.5" fill="transparent"><title>Week of 2026-08-03: 8 contributions</title></circle>
-<circle cx="325.27" cy="128.32" r="3.5" fill="transparent"><title>Week of 2026-08-10: 57 contributions</title></circle>
-<circle cx="333.08" cy="140.42" r="3.5" fill="transparent"><title>Week of 2026-08-17: 10 contributions</title></circle>
-<circle cx="340.88" cy="141.20" r="3.5" fill="transparent"><title>Week of 2026-08-24: 7 contributions</title></circle>
-<circle cx="348.69" cy="141.45" r="3.5" fill="transparent"><title>Week of 2026-08-31: 6 contributions</title></circle>
-<circle cx="356.50" cy="138.11" r="3.5" fill="transparent"><title>Week of 2026-09-07: 19 contributions</title></circle>
-<circle cx="364.31" cy="134.76" r="3.5" fill="transparent"><title>Week of 2026-09-14: 32 contributions</title></circle>
-<circle cx="372.12" cy="129.87" r="3.5" fill="transparent"><title>Week of 2026-09-21: 51 contributions</title></circle>
-<circle cx="379.92" cy="136.56" r="3.5" fill="transparent"><title>Week of 2026-09-28: 25 contributions</title></circle>
-<circle cx="387.73" cy="138.11" r="3.5" fill="transparent"><title>Week of 2026-10-05: 19 contributions</title></circle>
-<circle cx="395.54" cy="130.64" r="3.5" fill="transparent"><title>Week of 2026-10-12: 48 contributions</title></circle>
-<circle cx="403.35" cy="79.13" r="3.5" fill="transparent"><title>Week of 2026-10-19: 248 contributions</title></circle>
-<circle cx="411.15" cy="131.67" r="3.5" fill="transparent"><title>Week of 2026-10-26: 44 contributions</title></circle>
-<circle cx="418.96" cy="139.39" r="3.5" fill="transparent"><title>Week of 2026-11-02: 14 contributions</title></circle>
-<circle cx="426.77" cy="105.40" r="3.5" fill="transparent"><title>Week of 2026-11-09: 146 contributions</title></circle>
-<circle cx="434.58" cy="130.38" r="3.5" fill="transparent"><title>Week of 2026-11-16: 49 contributions</title></circle>
-<circle cx="442.38" cy="120.08" r="3.5" fill="transparent"><title>Week of 2026-11-23: 89 contributions</title></circle>
-<circle cx="450.19" cy="138.11" r="3.5" fill="transparent"><title>Week of 2026-11-30: 19 contributions</title></circle>
-<circle cx="458.00" cy="66.00" r="3.5" fill="transparent"><title>Week of 2026-12-07: 299 contributions</title></circle>
+<circle cx="59.66" cy="141.45" r="3.5" fill="transparent"><title>Week of 2025-12-15: 6 contributions</title></circle>
+<circle cx="67.32" cy="143.00" r="3.5" fill="transparent"><title>Week of 2025-12-22: 0 contributions</title></circle>
+<circle cx="74.98" cy="143.00" r="3.5" fill="transparent"><title>Week of 2025-12-29: 0 contributions</title></circle>
+<circle cx="82.64" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-01-05: 0 contributions</title></circle>
+<circle cx="90.30" cy="142.48" r="3.5" fill="transparent"><title>Week of 2026-01-12: 2 contributions</title></circle>
+<circle cx="97.96" cy="141.20" r="3.5" fill="transparent"><title>Week of 2026-01-19: 7 contributions</title></circle>
+<circle cx="105.62" cy="142.74" r="3.5" fill="transparent"><title>Week of 2026-01-26: 1 contributions</title></circle>
+<circle cx="113.28" cy="134.50" r="3.5" fill="transparent"><title>Week of 2026-02-02: 33 contributions</title></circle>
+<circle cx="120.94" cy="139.91" r="3.5" fill="transparent"><title>Week of 2026-02-09: 12 contributions</title></circle>
+<circle cx="128.60" cy="141.20" r="3.5" fill="transparent"><title>Week of 2026-02-16: 7 contributions</title></circle>
+<circle cx="136.26" cy="140.68" r="3.5" fill="transparent"><title>Week of 2026-02-23: 9 contributions</title></circle>
+<circle cx="143.92" cy="141.71" r="3.5" fill="transparent"><title>Week of 2026-03-02: 5 contributions</title></circle>
+<circle cx="151.58" cy="140.68" r="3.5" fill="transparent"><title>Week of 2026-03-09: 9 contributions</title></circle>
+<circle cx="159.25" cy="139.91" r="3.5" fill="transparent"><title>Week of 2026-03-16: 12 contributions</title></circle>
+<circle cx="166.91" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-03-23: 0 contributions</title></circle>
+<circle cx="174.57" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-03-30: 0 contributions</title></circle>
+<circle cx="182.23" cy="141.97" r="3.5" fill="transparent"><title>Week of 2026-04-06: 4 contributions</title></circle>
+<circle cx="189.89" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-04-13: 0 contributions</title></circle>
+<circle cx="197.55" cy="142.74" r="3.5" fill="transparent"><title>Week of 2026-04-20: 1 contributions</title></circle>
+<circle cx="205.21" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-04-27: 0 contributions</title></circle>
+<circle cx="212.87" cy="137.08" r="3.5" fill="transparent"><title>Week of 2026-05-04: 23 contributions</title></circle>
+<circle cx="220.53" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-05-11: 0 contributions</title></circle>
+<circle cx="228.19" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-05-18: 0 contributions</title></circle>
+<circle cx="235.85" cy="137.08" r="3.5" fill="transparent"><title>Week of 2026-05-25: 23 contributions</title></circle>
+<circle cx="243.51" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-06-01: 0 contributions</title></circle>
+<circle cx="251.17" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-06-08: 0 contributions</title></circle>
+<circle cx="258.83" cy="143.00" r="3.5" fill="transparent"><title>Week of 2026-06-15: 0 contributions</title></circle>
+<circle cx="266.49" cy="137.33" r="3.5" fill="transparent"><title>Week of 2026-06-22: 22 contributions</title></circle>
+<circle cx="274.15" cy="139.91" r="3.5" fill="transparent"><title>Week of 2026-06-29: 12 contributions</title></circle>
+<circle cx="281.81" cy="141.45" r="3.5" fill="transparent"><title>Week of 2026-07-06: 6 contributions</title></circle>
+<circle cx="289.47" cy="140.68" r="3.5" fill="transparent"><title>Week of 2026-07-13: 9 contributions</title></circle>
+<circle cx="297.13" cy="141.45" r="3.5" fill="transparent"><title>Week of 2026-07-20: 6 contributions</title></circle>
+<circle cx="304.79" cy="140.94" r="3.5" fill="transparent"><title>Week of 2026-07-27: 8 contributions</title></circle>
+<circle cx="312.45" cy="140.94" r="3.5" fill="transparent"><title>Week of 2026-08-03: 8 contributions</title></circle>
+<circle cx="320.11" cy="128.32" r="3.5" fill="transparent"><title>Week of 2026-08-10: 57 contributions</title></circle>
+<circle cx="327.77" cy="140.42" r="3.5" fill="transparent"><title>Week of 2026-08-17: 10 contributions</title></circle>
+<circle cx="335.43" cy="141.20" r="3.5" fill="transparent"><title>Week of 2026-08-24: 7 contributions</title></circle>
+<circle cx="343.09" cy="141.45" r="3.5" fill="transparent"><title>Week of 2026-08-31: 6 contributions</title></circle>
+<circle cx="350.75" cy="138.11" r="3.5" fill="transparent"><title>Week of 2026-09-07: 19 contributions</title></circle>
+<circle cx="358.42" cy="134.76" r="3.5" fill="transparent"><title>Week of 2026-09-14: 32 contributions</title></circle>
+<circle cx="366.08" cy="129.87" r="3.5" fill="transparent"><title>Week of 2026-09-21: 51 contributions</title></circle>
+<circle cx="373.74" cy="136.56" r="3.5" fill="transparent"><title>Week of 2026-09-28: 25 contributions</title></circle>
+<circle cx="381.40" cy="138.11" r="3.5" fill="transparent"><title>Week of 2026-10-05: 19 contributions</title></circle>
+<circle cx="389.06" cy="130.64" r="3.5" fill="transparent"><title>Week of 2026-10-12: 48 contributions</title></circle>
+<circle cx="396.72" cy="79.13" r="3.5" fill="transparent"><title>Week of 2026-10-19: 248 contributions</title></circle>
+<circle cx="404.38" cy="131.67" r="3.5" fill="transparent"><title>Week of 2026-10-26: 44 contributions</title></circle>
+<circle cx="412.04" cy="139.39" r="3.5" fill="transparent"><title>Week of 2026-11-02: 14 contributions</title></circle>
+<circle cx="419.70" cy="105.40" r="3.5" fill="transparent"><title>Week of 2026-11-09: 146 contributions</title></circle>
+<circle cx="427.36" cy="130.38" r="3.5" fill="transparent"><title>Week of 2026-11-16: 49 contributions</title></circle>
+<circle cx="435.02" cy="120.08" r="3.5" fill="transparent"><title>Week of 2026-11-23: 89 contributions</title></circle>
+<circle cx="442.68" cy="138.11" r="3.5" fill="transparent"><title>Week of 2026-11-30: 19 contributions</title></circle>
+<circle cx="450.34" cy="66.00" r="3.5" fill="transparent"><title>Week of 2026-12-07: 299 contributions</title></circle>
+<circle cx="458.00" cy="139.39" r="3.5" fill="transparent"><title>Week of 2026-12-14: 14 contributions</title></circle>
 <text x="52" y="167" class="muted" font-size="11" xml:space="preserve" text-anchor="start">14 Dec 2025</text>
-<text x="458" y="167" class="muted" font-size="11" xml:space="preserve" text-anchor="end">13 Dec 2026</text>
+<text x="458" y="167" class="muted" font-size="11" xml:space="preserve" text-anchor="end">15 Dec 2026</text>
 <path d="M484 22V170" stroke="#303a45"/>
 <text x="506" y="32" class="number" font-size="18" xml:space="preserve" >Totals by weekday</text>
-<rect x="517.43" y="123.93" width="16" height="19.07" rx="3" fill="#488c71"/>
-<text x="525.43" y="115.93" class="bright" font-size="12" xml:space="preserve" text-anchor="middle">88</text>
+<rect x="517.43" y="120.89" width="16" height="22.11" rx="3" fill="#488c71"/>
+<text x="525.43" y="112.89" class="bright" font-size="12" xml:space="preserve" text-anchor="middle">102</text>
 <text x="525.43" y="159" class="muted" font-size="11" xml:space="preserve" text-anchor="middle">Mon</text>
 <rect x="556.29" y="102.91" width="16" height="40.09" rx="3" fill="#488c71"/>
 <text x="564.29" y="94.91" class="bright" font-size="12" xml:space="preserve" text-anchor="middle">185</text>
