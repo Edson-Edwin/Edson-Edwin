@@ -1,72 +1,84 @@
 # Edson Edwin Ninan
 
-I’m a **software engineer** focused on distributed systems and cloud infrastructure.<br>
-I build Linux tools and contribute to open source in Rust, Go, Python and Java.<br>
-Final-year MCA student · Amal Jyothi College of Engineering · CGPA 8.86
+I’m looking for **backend engineering roles** focused on distributed systems and cloud infrastructure.<br>
+I build real-time services and Linux tools in Java, Go, Rust and Python.<br>
+MCA at Amal Jyothi College of Engineering · **Graduation expected in March 2027** · CGPA 8.86
 
 [Portfolio](https://www.edsonedwinninan.online) · [LinkedIn](https://linkedin.com/in/edson-edwin-ninan) · [Email](mailto:edsonedwin01@gmail.com) · [LeetCode](https://leetcode.com/u/Edson-Edwin/)
 
-## Selected engineering decisions
+## Engineering decisions
 
-**[How Odyssey saves memory when filtering large folders](https://github.com/Kochi-Labs/odyssey/pull/259)**<br>
-A filter that hides just a few files can still leave almost a million rows to index. I changed Odyssey to store consecutive matches as ranges. In a test with one million files on x86-64, 999,996 matches fell into four ranges. The row index alone shrank from at least 3.81 MiB to 96 bytes. When matches split into more than 32 ranges, Odyssey switches back to a flat index for direct lookups.
+**[RiderSync · Keep live updates independent of database writes](https://github.com/Edson-Edwin/RiderSync/blob/HEAD/docs/API_PERFORMANCE.md#live-sharing)**<br>
+A slow database write used to delay the next GPS update. I separated WebSocket broadcasts from storage. While one write runs, each session keeps only the newest pending position.
 
-**[How RiderSync keeps location updates flowing during slow writes](https://github.com/Edson-Edwin/RiderSync/blob/HEAD/docs/API_PERFORMANCE.md#live-sharing)**<br>
-I separated live broadcasts from database writes so riders can share their next position while a write is still in progress. The snapshot table stores only the latest position per rider, so each session keeps just the newest pending update.
+**[Odyssey · Store matching files as ranges](https://github.com/Kochi-Labs/odyssey/pull/259)**<br>
+In a million-file test, 999,996 matches formed four ranges. Storing those ranges cut the row index from at least 3.81 MiB to **96 bytes** on x86-64. Beyond 32 ranges, I use a flat index for direct lookups.
 
-## Open-source contributions
+## Selected open-source contributions
 
-| Merged | Project | What changed | Pull requests |
-| --- | --- | --- | --- |
-| 2026-12-24 | [OpenClaw](https://github.com/openclaw/openclaw) | Fixed the contributor checklist so it points to the current plugin import checks and explains when to run each one. The old commands referenced two deleted scripts. | [#215591](https://github.com/openclaw/openclaw/pull/215591) |
-| 2026-12-20 | [Toolforge Toolkit](https://github.com/angrezichatterbox/toolforge_toolkit) | Packaged Deployr for pip and npm, added installation tests in clean Linux containers, and restricted automated releases to the protected `prod` branch. | [#11](https://github.com/angrezichatterbox/toolforge_toolkit/pull/11), [#12](https://github.com/angrezichatterbox/toolforge_toolkit/pull/12) |
-| 2026-12-19 | [Muse4AI](https://github.com/andrew-babo/muse4ai) | Fixed glossary links so “API key” opens the definition for the full phrase and a later “API” still gets its own link. Released in [v2.1.1-beta.4](https://github.com/andrew-babo/muse4ai/releases/tag/v2.1.1-beta.4). | [#21](https://github.com/andrew-babo/muse4ai/pull/21) |
-| 2026-12-14 | [Archify](https://github.com/tt-a1i/archify) | Fixed Excalidraw exports so field changes in database diagrams stay visible in both the displayed and editable text. An added column now keeps its `+` marker. | [#1809](https://github.com/tt-a1i/archify/pull/1809) |
-| 2026-12-13 | [Obscura](https://github.com/h4ckf0r0day/obscura) | Corrected the benchmark instructions so contributors can run all 33 obstacle course stages from the Obscura repository root using the same fixtures as CI. | [#1895](https://github.com/h4ckf0r0day/obscura/pull/1895) |
-| 2026-12-13<br>2026-12-12<br>2026-12-09 | [rust-anything](https://github.com/erkamyaman/rust-anything) | Mapped Python’s `typing.Text` to Rust `String` and fixed duplicate Python extension entry points in PyO3 workspaces. The bridge now explains why anonymous Go structs stay in Go and recognizes more Java callers it can port. The scanner detects Swift process and host reads, Go’s `os.Args`, and Java and Kotlin print method references. The CLI names the crate to record when a recording is missing. | [#2256](https://github.com/erkamyaman/rust-anything/pull/2256), [#2265](https://github.com/erkamyaman/rust-anything/pull/2265), [#2253](https://github.com/erkamyaman/rust-anything/pull/2253), [#2250](https://github.com/erkamyaman/rust-anything/pull/2250), [#2226](https://github.com/erkamyaman/rust-anything/pull/2226), [#2171](https://github.com/erkamyaman/rust-anything/pull/2171), [#2163](https://github.com/erkamyaman/rust-anything/pull/2163), [#1999](https://github.com/erkamyaman/rust-anything/pull/1999) |
-| 2026-12-12 | [LangBot](https://github.com/langbot-app/LangBot) | Fixed the plugin generator so descriptions containing quotes, colons, or `#` survive the trip from user input to the packaged YAML manifest. | [#3491](https://github.com/langbot-app/LangBot/pull/3491) |
-| 2026-12-09 | [Game-Anything](https://github.com/HKUDS/Game-Anything) | Clarified in the English and Chinese READMEs that people play the GameHub games directly, while their agents compete in AGX arenas. | [#15](https://github.com/HKUDS/Game-Anything/pull/15) |
-| 2026-12-08 | [Sculta](https://github.com/wrong-nebula/sculta) | Fixed the npm package’s WebAssembly loader so a valid module loads even when the server adds parameters to the `Content-Type` header or changes its capitalization. | [#344 (merge commit)](https://github.com/wrong-nebula/sculta/commit/6c08f11ddb2a316e6af8328214a6b6e735a348ca) |
+| Project | What changed | Merged PRs |
+| --- | --- | --- |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | Fixed duplicate Python entry points when linking PyO3 libraries in a Cargo workspace. | [#2226](https://github.com/erkamyaman/rust-anything/pull/2226) |
+| [Toolforge Toolkit](https://github.com/angrezichatterbox/toolforge_toolkit) | Packaged Deployr for pip and npm. Limited releases to the protected `prod` branch. | [#11](https://github.com/angrezichatterbox/toolforge_toolkit/pull/11), [#12](https://github.com/angrezichatterbox/toolforge_toolkit/pull/12) |
+| [Sculta](https://github.com/wrong-nebula/sculta) | Fixed WebAssembly loading for mixed-case `Content-Type` headers and extra parameters. | [#344](https://github.com/wrong-nebula/sculta/commit/6c08f11ddb2a316e6af8328214a6b6e735a348ca) |
+| [LangBot](https://github.com/langbot-app/LangBot) | Preserved quotes, colons and `#` in generated YAML plugin descriptions. | [#3491](https://github.com/langbot-app/LangBot/pull/3491) |
+| [Archify](https://github.com/tt-a1i/archify) | Kept edited database fields and their change markers visible in Excalidraw exports. | [#1809](https://github.com/tt-a1i/archify/pull/1809) |
+| [Muse4AI](https://github.com/andrew-babo/muse4ai) | Fixed glossary links for overlapping terms such as “API key” and “API”. | [#21](https://github.com/andrew-babo/muse4ai/pull/21) · [Release](https://github.com/andrew-babo/muse4ai/releases/tag/v2.1.1-beta.4) |
 
-[Explore my merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AEdson-Edwin)
+<details>
+<summary><strong>rust-anything · PyO3 fix and seven more merged PRs</strong></summary>
+
+Two generated libraries exported the same Python initializer. I gated it behind a Cargo feature enabled only for extension builds. The workspace linked successfully, and both extensions matched Python’s behavior in all 211 test cases.
+
+- **Language bridges** — Handled Java functional operators ([#2250](https://github.com/erkamyaman/rust-anything/pull/2250)), explained why anonymous structs stay in Go ([#2253](https://github.com/erkamyaman/rust-anything/pull/2253)) and mapped Python’s `typing.Text` to Rust strings ([#2256](https://github.com/erkamyaman/rust-anything/pull/2256)).
+- **Side effects** — Detected Java and Kotlin print references ([#1999](https://github.com/erkamyaman/rust-anything/pull/1999)), Go reads of `os.Args` ([#2163](https://github.com/erkamyaman/rust-anything/pull/2163)) and Swift process and host reads ([#2171](https://github.com/erkamyaman/rust-anything/pull/2171)).
+- **CLI** — Named the crate in the suggested recording command ([#2265](https://github.com/erkamyaman/rust-anything/pull/2265)).
+
+</details>
+
+<details>
+<summary><strong>Documentation contributions</strong></summary>
+
+- [OpenClaw](https://github.com/openclaw/openclaw) [#215591](https://github.com/openclaw/openclaw/pull/215591) — Replaced two deleted scripts in the contributor checklist with the current import checks.
+- [Obscura](https://github.com/h4ckf0r0day/obscura) [#1895](https://github.com/h4ckf0r0day/obscura/pull/1895) — Documented how to run all 33 benchmark stages with the same fixtures as CI.
+- [Game-Anything](https://github.com/HKUDS/Game-Anything) [#15](https://github.com/HKUDS/Game-Anything/pull/15) — Clarified which games people and agents play in the English and Chinese READMEs.
+
+</details>
+
+[Explore my merged pull requests](https://github.com/search?q=is:pr+is:merged+author:Edson-Edwin&type=pullrequests)
 
 ## Featured projects
 
-| Project | Inside the implementation |
-| --- | --- |
-| **[Odyssey](https://github.com/Kochi-Labs/odyssey)**<br>Linux file explorer · Rust, GTK4 | I deferred offscreen icons and stopped binding the same filename twice. In a folder with 100,000 files, that cut startup row bindings from 410 to 205 and median CPU time for row setup from 5.18 to 2.95 ms. [Benchmark details](https://github.com/Kochi-Labs/odyssey/blob/ad3a19889552abd3b2c3ad79eb26261c14cb74f2/README.md#benchmark-details)<br>I also added [duplicate file detection](https://github.com/Kochi-Labs/odyssey/pull/108), [retries for failed copies](https://github.com/Kochi-Labs/odyssey/pull/110) and [per-file progress for network transfers](https://github.com/Kochi-Labs/odyssey/pull/157). |
-| **[RiderSync](https://github.com/Edson-Edwin/RiderSync)** · Docker Compose, Nginx | My self-hostable platform for motorcycle clubs. Riders plan routes, share live locations, and check in at regroup stops. I use Nginx to route sign-in and ride-planning requests to separate services and WebSocket connections to the service that broadcasts live rider locations. [Gateway configuration](https://github.com/Edson-Edwin/RiderSync/blob/HEAD/gateway/nginx.conf) · [Self-host RiderSync](https://github.com/Edson-Edwin/RiderSync/blob/HEAD/docs/HOSTING_STEP_BY_STEP.md) |
-| **[Compass](https://github.com/Wikimedians-of-Kerala-UG-Technical/Compass)** · Python, HTTPX, Locust | Helps Wikipedia editors find articles to improve. I moved article analysis to async HTTP. In a local test with a simulated Wikipedia response, the first analysis made one API request. Repeating it for the same title made zero. [Merged contribution](https://github.com/Wikimedians-of-Kerala-UG-Technical/Compass-Fork/pull/4) |
-| **[Terraform Provider for Zoho Catalyst](https://github.com/Edson-Edwin/terraform-provider-catalyst)** · Go, Terraform | A community provider for managing Catalyst infrastructure. In a live development test, Terraform provisioned an AppSail service, a NoSQL item, and a private storage object. A second plan showed no changes, and teardown removed all three. [Test result](https://github.com/Edson-Edwin/terraform-provider-catalyst/blob/e428e2dbf77584bf508bfdb0be6f11f70d009338/API_COVERAGE.md?plain=1#L608) · [Try the provider](https://github.com/Edson-Edwin/terraform-provider-catalyst/blob/HEAD/examples/quickstart/README.md) |
+**[RiderSync](https://github.com/Edson-Edwin/RiderSync)** · Java, Spring Boot, Kafka, Redis, WebSockets<br>
+A self-hosted platform for motorcycle clubs. Kafka carries ride events, Redis stores current state and WebSockets stream live locations to riders. [Gateway](https://github.com/Edson-Edwin/RiderSync/blob/HEAD/gateway/nginx.conf) · [Self-hosting guide](https://github.com/Edson-Edwin/RiderSync/blob/HEAD/docs/HOSTING_STEP_BY_STEP.md)
+
+**[Odyssey](https://github.com/Kochi-Labs/odyssey)** · Rust, GTK4<br>
+In this Linux file manager, I halved startup row bindings for a 100,000-file folder and cut [median row setup CPU time](https://github.com/Kochi-Labs/odyssey/blob/ad3a19889552abd3b2c3ad79eb26261c14cb74f2/README.md#benchmark-details) from 5.18 ms to 2.95 ms.
+
+**[Terraform Provider for Zoho Catalyst](https://github.com/Edson-Edwin/terraform-provider-catalyst)** · Go, Terraform<br>
+Manages AppSail services, NoSQL items and storage objects. In a live test, a second plan showed no changes and teardown removed all three resources. [Test result](https://github.com/Edson-Edwin/terraform-provider-catalyst/blob/e428e2dbf77584bf508bfdb0be6f11f70d009338/API_COVERAGE.md?plain=1#L608) · [Quickstart](https://github.com/Edson-Edwin/terraform-provider-catalyst/blob/HEAD/examples/quickstart/README.md)
 
 <details>
-<summary><strong>Six more projects</strong></summary>
+<summary><strong>More projects and contributions</strong></summary>
 
-| Project | Inside the implementation |
-| --- | --- |
-| **[DriftShare](https://github.com/Edson-Edwin/Driftshare)** · JavaScript, WebRTC | Moves files up to 5 GB between browsers on a local network. Each recipient can accept, cancel, or retry their own transfer. Large files stream to disk, and the host can resume eligible interrupted downloads. |
-| **[FaceLock](https://github.com/Edson-Edwin/linux-face-unlock)** · Linux, Rust, PAM | Opens the infrared camera while the recognition models load. A fresh process checks each unlock, while an optional service keeps model data warm between attempts. I measured when that service gives its memory back. [Benchmark data](https://github.com/Edson-Edwin/linux-face-unlock/blob/HEAD/benchmarks/model-cache.json) |
-| **[Hyprland dotfiles](https://github.com/Edson-Edwin/dots-hyprland)** · Fedora, Lua, Quickshell | My Fedora desktop builds on end-4’s Illogical Impulse shell. I added a system monitor that stops sampling when its panel closes and a presentation shortcut that mirrors my laptop onto a projector while keeping my workspaces in place. [Edson edition guide](https://github.com/Edson-Edwin/dots-hyprland/blob/HEAD/EDSON.md) |
-| **[Sheets Mailer](https://github.com/Edson-Edwin/Sheets_Mailer)** · TypeScript, Google Apps Script | A static site turns a spreadsheet into personalized email previews in the browser. It exports a script that checks quotas and requires a dry run before sending from the user's own Google account. |
-| **[Mandhi Calc](https://github.com/Edson-Edwin/mandhi-calc)** · JavaScript | Splits a group meal by the portions each person ate and the extras they shared. It reconciles the individual shares with the restaurant total, including tax and adjustments, entirely in the browser. |
-| **[LuxeStay](https://github.com/Edson-Edwin/Luxestay)** · Django, Next.js, MySQL | A hotel management platform with a Django REST API and a Next.js frontend. |
+- **[Compass](https://github.com/Wikimedians-of-Kerala-UG-Technical/Compass)** — [Added paginated references and async HTTP requests](https://github.com/Wikimedians-of-Kerala-UG-Technical/Compass-Fork/pull/4) so Wikipedia editors can load more sources without reloading the article guide.
+- **[DriftShare](https://github.com/Edson-Edwin/Driftshare)** — Streams files up to 5 GB between browsers over WebRTC, with independent retries for each recipient.
+- **[FaceLock](https://github.com/Edson-Edwin/linux-face-unlock)** — Overlaps camera startup with model loading for Linux face unlock. [Benchmark data](https://github.com/Edson-Edwin/linux-face-unlock/blob/HEAD/benchmarks/model-cache.json)
+- **[Hyprland dotfiles](https://github.com/Edson-Edwin/dots-hyprland)** — Built a Fedora system monitor that stops sampling when its panel closes. [Edson edition guide](https://github.com/Edson-Edwin/dots-hyprland/blob/HEAD/EDSON.md)
+- **[Sheets Mailer](https://github.com/Edson-Edwin/Sheets_Mailer)** — Previews personalized emails from a spreadsheet and checks sending quotas before delivery.
+- **[Mandhi Calc](https://github.com/Edson-Edwin/mandhi-calc)** — Splits restaurant bills by portions and shared extras, including taxes and adjustments.
+
+More Odyssey work includes [duplicate file detection](https://github.com/Kochi-Labs/odyssey/pull/108), [retries for failed copies](https://github.com/Kochi-Labs/odyssey/pull/110) and [per-file progress for network transfers](https://github.com/Kochi-Labs/odyssey/pull/157).
 
 </details>
 
 [Browse my repositories](https://github.com/Edson-Edwin?tab=repositories)
 
-## Technical articles and engineering decisions
+## Technical articles
 
-### Technical articles
-
-- [Inside RiderSync: APIs, events, and live ride state](https://www.edsonedwinninan.online/writing/34d95b1f-2dcb-4528-a37d-c88f06e89409) — How I use Kafka for ride events, Redis for current state and WebSockets for live locations.
-- [From code to a self-hosted Linux service](https://www.edsonedwinninan.online/writing/d0cfe4e0-0843-42b4-851a-c528cf856499) — How I deploy RiderSync on Linux and automate provisioning and configuration with Terraform and Ansible.
-- [Open-source contributions, December 2026](https://www.edsonedwinninan.online/writing/open-source-contributions-december-2026) — A closer look at fixes I contributed to Sculta, rust-anything and other projects.
-
-### Engineering decisions
-
-**[Why rust-anything enables Python entry points only for extension builds](https://github.com/erkamyaman/rust-anything/pull/2226)**<br>
-Two generated Rust libraries exported the same Python initializer, so linking them together failed. I moved the initializer behind a Cargo feature that extension builds enable. The workspace tests passed, and both extensions matched Python’s behavior in all 211 test cases.
+- [Inside RiderSync: APIs, events, and live ride state](https://www.edsonedwinninan.online/writing/34d95b1f-2dcb-4528-a37d-c88f06e89409)
+- [From code to a self-hosted Linux service](https://www.edsonedwinninan.online/writing/d0cfe4e0-0843-42b4-851a-c528cf856499)
+- [Open-source contributions, December 2026](https://www.edsonedwinninan.online/writing/open-source-contributions-december-2026)
 
 ## GitHub activity
 
