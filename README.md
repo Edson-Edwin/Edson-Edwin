@@ -10,13 +10,15 @@ Final-year MCA student · Amal Jyothi College of Engineering · CGPA 8.86
 
 | Merged | Project | What changed | Pull requests |
 | --- | --- | --- | --- |
+| 2026-12-24 | [OpenClaw](https://github.com/openclaw/openclaw) | Fixed the contributor checklist so it points to the current plugin import checks and explains when to run each one. The old commands referenced two deleted scripts. | [#215591](https://github.com/openclaw/openclaw/pull/215591) |
+| 2026-12-20 | [Toolforge Toolkit](https://github.com/angrezichatterbox/toolforge_toolkit) | Packaged Deployr for pip and npm, added installation tests in clean Linux containers, and restricted automated releases to the protected `prod` branch. | [#11](https://github.com/angrezichatterbox/toolforge_toolkit/pull/11), [#12](https://github.com/angrezichatterbox/toolforge_toolkit/pull/12) |
 | 2026-12-19 | [Muse4AI](https://github.com/andrew-babo/muse4ai) | Fixed glossary links so “API key” opens the definition for the full phrase and a later “API” still gets its own link. Released in [v2.1.1-beta.4](https://github.com/andrew-babo/muse4ai/releases/tag/v2.1.1-beta.4). | [#21](https://github.com/andrew-babo/muse4ai/pull/21) |
 | 2026-12-14 | [Archify](https://github.com/tt-a1i/archify) | Fixed Excalidraw exports so field changes in database diagrams stay visible in both the displayed and editable text. An added column now keeps its `+` marker. | [#1809](https://github.com/tt-a1i/archify/pull/1809) |
 | 2026-12-13 | [Obscura](https://github.com/h4ckf0r0day/obscura) | Corrected the benchmark instructions so contributors can run all 33 obstacle course stages from the Obscura repository root using the same fixtures as CI. | [#1895](https://github.com/h4ckf0r0day/obscura/pull/1895) |
 | 2026-12-13<br>2026-12-12<br>2026-12-09 | [rust-anything](https://github.com/erkamyaman/rust-anything) | Mapped Python’s `typing.Text` to Rust `String` and fixed duplicate Python extension entry points in PyO3 workspaces. The bridge now explains why anonymous Go structs stay in Go and recognizes more Java callers it can port. The scanner detects Swift process and host reads, Go’s `os.Args`, and Java and Kotlin print method references. The CLI names the crate to record when a recording is missing. | [#2256](https://github.com/erkamyaman/rust-anything/pull/2256), [#2265](https://github.com/erkamyaman/rust-anything/pull/2265), [#2253](https://github.com/erkamyaman/rust-anything/pull/2253), [#2250](https://github.com/erkamyaman/rust-anything/pull/2250), [#2226](https://github.com/erkamyaman/rust-anything/pull/2226), [#2171](https://github.com/erkamyaman/rust-anything/pull/2171), [#2163](https://github.com/erkamyaman/rust-anything/pull/2163), [#1999](https://github.com/erkamyaman/rust-anything/pull/1999) |
 | 2026-12-12 | [LangBot](https://github.com/langbot-app/LangBot) | Fixed the plugin generator so descriptions containing quotes, colons, or `#` survive the trip from user input to the packaged YAML manifest. | [#3491](https://github.com/langbot-app/LangBot/pull/3491) |
 | 2026-12-09 | [Game-Anything](https://github.com/HKUDS/Game-Anything) | Clarified in the English and Chinese READMEs that people play the GameHub games directly, while their agents compete in AGX arenas. | [#15](https://github.com/HKUDS/Game-Anything/pull/15) |
-| 2026-12-08 | [Sculta](https://github.com/wrong-nebula/sculta) | Fixed the npm package’s WebAssembly loader so a valid module loads even when the server adds parameters to the `Content-Type` header or changes its capitalization. | [#344](https://github.com/wrong-nebula/sculta/pull/344) |
+| 2026-12-08 | [Sculta](https://github.com/wrong-nebula/sculta) | Fixed the npm package’s WebAssembly loader so a valid module loads even when the server adds parameters to the `Content-Type` header or changes its capitalization. | [#344 (merge commit)](https://github.com/wrong-nebula/sculta/commit/6c08f11ddb2a316e6af8328214a6b6e735a348ca) |
 
 [Explore my merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AEdson-Edwin)
 
@@ -54,6 +56,9 @@ Final-year MCA student · Amal Jyothi College of Engineering · CGPA 8.86
 - [Open-source contributions, December 2026](https://www.edsonedwinninan.online/writing/open-source-contributions-december-2026) — A closer look at fixes I contributed to Sculta, rust-anything and other projects.
 
 ### Engineering decisions
+
+**[How Odyssey saves memory when filtering large folders](https://github.com/Kochi-Labs/odyssey/pull/259)**<br>
+A filter that hides just a few files can still leave almost a million rows to index. I changed Odyssey to store consecutive matches as ranges. In a test with one million files on x86-64, 999,996 matches fell into four ranges. The row index alone shrank from at least 3.81 MiB to 96 bytes. When matches split into more than 32 ranges, Odyssey switches back to a flat index for direct lookups.
 
 **[How RiderSync keeps location updates flowing during slow writes](https://github.com/Edson-Edwin/RiderSync/blob/HEAD/docs/API_PERFORMANCE.md#live-sharing)**<br>
 I separated live broadcasts from database writes so riders can share their next position while a write is still in progress. The snapshot table stores only the latest position per rider, so each session keeps just the newest pending update.
