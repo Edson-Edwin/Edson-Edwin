@@ -6,6 +6,14 @@ Final-year MCA student · Amal Jyothi College of Engineering · CGPA 8.86
 
 [Portfolio](https://www.edsonedwinninan.online) · [LinkedIn](https://linkedin.com/in/edson-edwin-ninan) · [Email](mailto:edsonedwin01@gmail.com) · [LeetCode](https://leetcode.com/u/Edson-Edwin/)
 
+## Selected engineering decisions
+
+**[How Odyssey saves memory when filtering large folders](https://github.com/Kochi-Labs/odyssey/pull/259)**<br>
+A filter that hides just a few files can still leave almost a million rows to index. I changed Odyssey to store consecutive matches as ranges. In a test with one million files on x86-64, 999,996 matches fell into four ranges. The row index alone shrank from at least 3.81 MiB to 96 bytes. When matches split into more than 32 ranges, Odyssey switches back to a flat index for direct lookups.
+
+**[How RiderSync keeps location updates flowing during slow writes](https://github.com/Edson-Edwin/RiderSync/blob/HEAD/docs/API_PERFORMANCE.md#live-sharing)**<br>
+I separated live broadcasts from database writes so riders can share their next position while a write is still in progress. The snapshot table stores only the latest position per rider, so each session keeps just the newest pending update.
+
 ## Open-source contributions
 
 | Merged | Project | What changed | Pull requests |
@@ -56,12 +64,6 @@ Final-year MCA student · Amal Jyothi College of Engineering · CGPA 8.86
 - [Open-source contributions, December 2026](https://www.edsonedwinninan.online/writing/open-source-contributions-december-2026) — A closer look at fixes I contributed to Sculta, rust-anything and other projects.
 
 ### Engineering decisions
-
-**[How Odyssey saves memory when filtering large folders](https://github.com/Kochi-Labs/odyssey/pull/259)**<br>
-A filter that hides just a few files can still leave almost a million rows to index. I changed Odyssey to store consecutive matches as ranges. In a test with one million files on x86-64, 999,996 matches fell into four ranges. The row index alone shrank from at least 3.81 MiB to 96 bytes. When matches split into more than 32 ranges, Odyssey switches back to a flat index for direct lookups.
-
-**[How RiderSync keeps location updates flowing during slow writes](https://github.com/Edson-Edwin/RiderSync/blob/HEAD/docs/API_PERFORMANCE.md#live-sharing)**<br>
-I separated live broadcasts from database writes so riders can share their next position while a write is still in progress. The snapshot table stores only the latest position per rider, so each session keeps just the newest pending update.
 
 **[Why rust-anything enables Python entry points only for extension builds](https://github.com/erkamyaman/rust-anything/pull/2226)**<br>
 Two generated Rust libraries exported the same Python initializer, so linking them together failed. I moved the initializer behind a Cargo feature that extension builds enable. The workspace tests passed, and both extensions matched Python’s behavior in all 211 test cases.
