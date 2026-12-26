@@ -7,8 +7,8 @@
 <path d="M52 66H458" stroke="#303a45"/>
 <text x="44" y="147" class="muted" font-size="11" xml:space="preserve" text-anchor="end">0</text>
 <path d="M52 143H458" stroke="#303a45"/>
-<polygon points="52,143 52.00,143.00 59.66,143.00 67.32,143.00 74.98,143.00 82.64,142.49 90.30,141.20 97.96,142.74 105.62,134.53 113.28,139.92 120.94,141.20 128.60,140.69 136.26,141.72 143.92,140.69 151.58,139.92 159.25,143.00 166.91,143.00 174.57,141.97 182.23,143.00 189.89,142.74 197.55,143.00 205.21,137.10 212.87,143.00 220.53,143.00 228.19,137.10 235.85,143.00 243.51,143.00 251.17,143.00 258.83,137.35 266.49,139.92 274.15,141.46 281.81,140.69 289.47,141.46 297.13,140.95 304.79,140.95 312.45,128.37 320.11,140.43 327.77,141.20 335.43,141.46 343.09,138.12 350.75,134.79 358.42,129.91 366.08,136.58 373.74,138.12 381.40,130.68 389.06,79.35 396.72,131.71 404.38,139.41 412.04,105.53 419.70,130.42 427.36,120.16 435.02,138.12 442.68,66.00 450.34,93.98 458.00,87.82 458,143" fill="#19342c"/>
-<polyline points="52.00,143.00 59.66,143.00 67.32,143.00 74.98,143.00 82.64,142.49 90.30,141.20 97.96,142.74 105.62,134.53 113.28,139.92 120.94,141.20 128.60,140.69 136.26,141.72 143.92,140.69 151.58,139.92 159.25,143.00 166.91,143.00 174.57,141.97 182.23,143.00 189.89,142.74 197.55,143.00 205.21,137.10 212.87,143.00 220.53,143.00 228.19,137.10 235.85,143.00 243.51,143.00 251.17,143.00 258.83,137.35 266.49,139.92 274.15,141.46 281.81,140.69 289.47,141.46 297.13,140.95 304.79,140.95 312.45,128.37 320.11,140.43 327.77,141.20 335.43,141.46 343.09,138.12 350.75,134.79 358.42,129.91 366.08,136.58 373.74,138.12 381.40,130.68 389.06,79.35 396.72,131.71 404.38,139.41 412.04,105.53 419.70,130.42 427.36,120.16 435.02,138.12 442.68,66.00 450.34,93.98 458.00,87.82" fill="none" stroke="#7ee787" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="52,143 52.00,143.00 59.66,143.00 67.32,143.00 74.98,143.00 82.64,142.49 90.30,141.20 97.96,142.74 105.62,134.53 113.28,139.92 120.94,141.20 128.60,140.69 136.26,141.72 143.92,140.69 151.58,139.92 159.25,143.00 166.91,143.00 174.57,141.97 182.23,143.00 189.89,142.74 197.55,143.00 205.21,137.10 212.87,143.00 220.53,143.00 228.19,137.10 235.85,143.00 243.51,143.00 251.17,143.00 258.83,137.35 266.49,139.92 274.15,141.46 281.81,140.69 289.47,141.46 297.13,140.95 304.79,140.95 312.45,128.37 320.11,140.43 327.77,141.20 335.43,141.46 343.09,138.12 350.75,134.79 358.42,129.91 366.08,136.58 373.74,138.12 381.40,130.68 389.06,79.35 396.72,131.71 404.38,139.41 412.04,105.53 419.70,130.42 427.36,120.16 435.02,138.12 442.68,66.00 450.34,93.98 458.00,85.25 458,143" fill="#19342c"/>
+<polyline points="52.00,143.00 59.66,143.00 67.32,143.00 74.98,143.00 82.64,142.49 90.30,141.20 97.96,142.74 105.62,134.53 113.28,139.92 120.94,141.20 128.60,140.69 136.26,141.72 143.92,140.69 151.58,139.92 159.25,143.00 166.91,143.00 174.57,141.97 182.23,143.00 189.89,142.74 197.55,143.00 205.21,137.10 212.87,143.00 220.53,143.00 228.19,137.10 235.85,143.00 243.51,143.00 251.17,143.00 258.83,137.35 266.49,139.92 274.15,141.46 281.81,140.69 289.47,141.46 297.13,140.95 304.79,140.95 312.45,128.37 320.11,140.43 327.77,141.20 335.43,141.46 343.09,138.12 350.75,134.79 358.42,129.91 366.08,136.58 373.74,138.12 381.40,130.68 389.06,79.35 396.72,131.71 404.38,139.41 412.04,105.53 419.70,130.42 427.36,120.16 435.02,138.12 442.68,66.00 450.34,93.98 458.00,85.25" fill="none" stroke="#7ee787" stroke-width="2.5" stroke-linejoin="round"/>
 <circle cx="52.00" cy="143.00" r="3.5" fill="transparent"><title>Week of 2025-12-15: 0 contributions</title></circle>
 <circle cx="59.66" cy="143.00" r="3.5" fill="transparent"><title>Week of 2025-12-22: 0 contributions</title></circle>
 <circle cx="67.32" cy="143.00" r="3.5" fill="transparent"><title>Week of 2025-12-29: 0 contributions</title></circle>
@@ -62,30 +62,30 @@
 <circle cx="435.02" cy="138.12" r="3.5" fill="transparent"><title>Week of 2026-11-30: 19 contributions</title></circle>
 <circle cx="442.68" cy="66.00" r="3.5" fill="transparent"><title>Week of 2026-12-07: 300 contributions</title></circle>
 <circle cx="450.34" cy="93.98" r="3.5" fill="transparent"><title>Week of 2026-12-14: 191 contributions</title></circle>
-<circle cx="458.00" cy="87.82" r="3.5" fill="transparent"><title>Week of 2026-12-21: 215 contributions</title></circle>
+<circle cx="458.00" cy="85.25" r="3.5" fill="transparent"><title>Week of 2026-12-21: 225 contributions</title></circle>
 <text x="52" y="167" class="muted" font-size="11" xml:space="preserve" text-anchor="start">21 Dec 2025</text>
-<text x="458" y="167" class="muted" font-size="11" xml:space="preserve" text-anchor="end">25 Dec 2026</text>
+<text x="458" y="167" class="muted" font-size="11" xml:space="preserve" text-anchor="end">26 Dec 2026</text>
 <path d="M484 22V170" stroke="#303a45"/>
 <text x="506" y="32" class="number" font-size="18" xml:space="preserve" >Totals by weekday</text>
-<rect x="517.43" y="126.51" width="16" height="16.49" rx="3" fill="#488c71"/>
-<text x="525.43" y="118.51" class="bright" font-size="12" xml:space="preserve" text-anchor="middle">98</text>
+<rect x="517.43" y="126.71" width="16" height="16.29" rx="3" fill="#488c71"/>
+<text x="525.43" y="118.71" class="bright" font-size="12" xml:space="preserve" text-anchor="middle">98</text>
 <text x="525.43" y="159" class="muted" font-size="11" xml:space="preserve" text-anchor="middle">Mon</text>
-<rect x="556.29" y="92.01" width="16" height="50.99" rx="3" fill="#488c71"/>
-<text x="564.29" y="84.01" class="bright" font-size="12" xml:space="preserve" text-anchor="middle">303</text>
+<rect x="556.29" y="92.62" width="16" height="50.38" rx="3" fill="#488c71"/>
+<text x="564.29" y="84.62" class="bright" font-size="12" xml:space="preserve" text-anchor="middle">303</text>
 <text x="564.29" y="159" class="muted" font-size="11" xml:space="preserve" text-anchor="middle">Tue</text>
 <rect x="595.14" y="73.00" width="16" height="70.00" rx="3" fill="#7ee787"/>
-<text x="603.14" y="65.0" class="bright" font-size="12" xml:space="preserve" text-anchor="middle">416</text>
+<text x="603.14" y="65.0" class="bright" font-size="12" xml:space="preserve" text-anchor="middle">421</text>
 <text x="603.14" y="159" class="muted" font-size="11" xml:space="preserve" text-anchor="middle">Wed</text>
-<rect x="634.00" y="109.35" width="16" height="33.65" rx="3" fill="#488c71"/>
-<text x="642.0" y="101.35" class="bright" font-size="12" xml:space="preserve" text-anchor="middle">200</text>
+<rect x="634.00" y="109.75" width="16" height="33.25" rx="3" fill="#488c71"/>
+<text x="642.0" y="101.75" class="bright" font-size="12" xml:space="preserve" text-anchor="middle">200</text>
 <text x="642.0" y="159" class="muted" font-size="11" xml:space="preserve" text-anchor="middle">Thu</text>
-<rect x="672.86" y="112.71" width="16" height="30.29" rx="3" fill="#488c71"/>
-<text x="680.86" y="104.71" class="bright" font-size="12" xml:space="preserve" text-anchor="middle">180</text>
+<rect x="672.86" y="113.07" width="16" height="29.93" rx="3" fill="#488c71"/>
+<text x="680.86" y="105.07" class="bright" font-size="12" xml:space="preserve" text-anchor="middle">180</text>
 <text x="680.86" y="159" class="muted" font-size="11" xml:space="preserve" text-anchor="middle">Fri</text>
-<rect x="711.71" y="86.80" width="16" height="56.20" rx="3" fill="#488c71"/>
-<text x="719.71" y="78.8" class="bright" font-size="12" xml:space="preserve" text-anchor="middle">334</text>
+<rect x="711.71" y="86.63" width="16" height="56.37" rx="3" fill="#488c71"/>
+<text x="719.71" y="78.63" class="bright" font-size="12" xml:space="preserve" text-anchor="middle">339</text>
 <text x="719.71" y="159" class="muted" font-size="11" xml:space="preserve" text-anchor="middle">Sat</text>
-<rect x="750.57" y="96.39" width="16" height="46.61" rx="3" fill="#488c71"/>
-<text x="758.57" y="88.39" class="bright" font-size="12" xml:space="preserve" text-anchor="middle">277</text>
+<rect x="750.57" y="96.94" width="16" height="46.06" rx="3" fill="#488c71"/>
+<text x="758.57" y="88.94" class="bright" font-size="12" xml:space="preserve" text-anchor="middle">277</text>
 <text x="758.57" y="159" class="muted" font-size="11" xml:space="preserve" text-anchor="middle">Sun</text>
 </svg>
